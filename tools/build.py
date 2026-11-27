@@ -44,7 +44,7 @@ def load():
     slugs = [a["slug"] for a in arts]
     if len(slugs) != len(set(slugs)):
         sys.exit("slug ganda")
-    today = datetime.date.today().isoformat()
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).date().isoformat()  # Asia/Jakarta
     arts = [a for a in arts if a["date"] <= today]  # jadwal ke depan tidak diterbitkan
     arts.sort(key=lambda a: (a["date"], a["slug"]), reverse=True)
     return arts
@@ -137,7 +137,7 @@ def main():
         write(path, h)
     write(*index_page(arts))
     write("/artikel/latest.json", json.dumps([{"t": a["title"], "d": a["desc"], "u": f"/artikel/{a['slug']}/", "k": a["kategori"], "tg": tgl(a["date"])} for a in arts[:6]], ensure_ascii=False))
-    urls = [("/artikel/", arts[0]["date"] if arts else datetime.date.today().isoformat())] + [(f"/artikel/{a['slug']}/", a.get("updated", a["date"])) for a in arts]
+    urls = [("/artikel/", arts[0]["date"] if arts else "2026-11-27")] + [(f"/artikel/{a['slug']}/", a.get("updated", a["date"])) for a in arts]
     write("/sitemap-artikel.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
     items = "".join(f"<item><title>{E(a['title'])}</title><link>{BASE}/artikel/{a['slug']}/</link><guid>{BASE}/artikel/{a['slug']}/</guid><pubDate>{datetime.datetime.fromisoformat(a['date']).strftime('%a, %d %b %Y 08:00:00 +0700')}</pubDate><description>{E(a['desc'])}</description></item>" for a in arts[:20])
     write("/artikel/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Artikel Plus \'Tra</title><link>{BASE}/artikel/</link><description>Panduan cat dan finishing</description><language>id</language>{items}</channel></rss>')
