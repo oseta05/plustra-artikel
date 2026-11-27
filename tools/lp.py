@@ -22,8 +22,10 @@ LPS = [
   faq=[("Permukaan apa saja yang bisa dilapisi?", "Dirancang untuk banyak jenis permukaan. Ceritakan material Anda; tim kami memastikan kecocokannya dan menyiapkan sampel."), ("Apakah bisa custom warna?", "Bisa. Kirim sampel atau kode warna; kami buatkan mock-up untuk Anda setujui sebelum produksi.")]),
  dict(slug="finishing-furniture", name="Finishing Furniture & Kayu", canon="/cat-furniture-kayu/",
   eyebrow="Untuk pabrik mebel & industri kayu",
-  h1='Supplier <span class="hl">finishing furniture</span> langsung dari pabrik',
-  lead="Stain, sealer, NC, PU, acid curing, water based, teak oil, sampai wax dari satu produsen di Yogyakarta. Dipakai pabrik furniture yang memasok hotel bintang 5 di berbagai negara.",
+  h1='Finishing furniture <span class="hl">kelas hotel bintang 5</span>, langsung dari pabrik',
+  lead="Stain, sealer, NC, PU, acid curing, water based, teak oil, sampai wax dari satu produsen di Yogyakarta. Dipercaya Vaughan Benz (Los Angeles, sejak 1986) selama 4 tahun untuk furniture proyek Hilton, Four Seasons, dan Grand Wailea.",
+  trust=[("4 tahun", " mitra Vaughan Benz"), ("25+", " tahun, sejak 2000"), ("Ekspor", " Filipina &amp; Australia")],
+  testi=("They are giving best results and quality of finishes to our products.", "Archelis Unabia", "Southeast Asia Operations Manager, Vaughan Benz Furniture"),
   bullets=["Water, solvent & oil base lengkap", "Custom warna sesuai sampel buyer", "Kapasitas warna custom 40 ton/hari"],
   benefits=[("Satu sistem", "Stain sampai top coat saling cocok, warna tidak bergeser."), ("Standar ekspor", "Dipakai untuk furniture hotel bintang 5 di luar negeri."), ("Custom warna", "Disamakan dengan sampel atau kode warna buyer."), ("Mock-up dulu", "Panel sampel disetujui sebelum produksi."), ("Kapasitas besar", "80 ton/hari warna dasar, 40 ton/hari custom."), ("Tim teknis", "Mendampingi uji coba di lini produksi Anda.")],
   proof=[("Vaughan Benz Furniture", "“They are giving best results and quality of finishes to our products.”"), ("Hotel bintang 5", "Hilton El Conquistador, Four Seasons Kyoto, Grand Wailea, Wilshire Grand."), ("Alila Villas Uluwatu", "Finishing elemen kayu eksterior.")],
@@ -72,6 +74,8 @@ CSS = """<style>
 .lp-top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
 .lp-bul{list-style:none;padding:0;margin:18px 0 0}.lp-bul li{padding-left:28px;position:relative;margin:8px 0;font-weight:600}
 .lp-bul li:before{content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--grn);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:.75rem}
+.lp-testi{margin:20px 0 0;padding:14px 18px;background:#fff;border-left:4px solid var(--red);border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,.06);max-width:560px}
+.lp-testi blockquote{margin:0;font-style:italic;color:#222}.lp-testi figcaption{margin-top:8px;font-size:.85rem;color:#666}.lp-testi figcaption b{color:#222}
 .lp-trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:22px;color:#444;font-size:.95rem}.lp-trust b{color:var(--red)}
 .lp-form{background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 40px rgba(0,0,0,.08);border-top:5px solid var(--red)}
 .lp-form h2{font-size:1.35rem;margin:0 0 4px}.lp-form p.s{margin:0 0 14px;color:#666;font-size:.95rem}
@@ -110,6 +114,12 @@ def page(lp):
     prf = "".join(f'<div class="card" style="--c:var({C5[(i+2)%5]})"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for i, (a, b) in enumerate(lp["proof"]))
     faq = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in lp["faq"])
     note = f'<p class="note" style="margin-top:14px">{E(lp["note"])}</p>' if lp.get("note") else ""
+    tr = lp.get("trust") or [("25+", " tahun, sejak 2000"), ("80 ton", "/hari kapasitas"), ("Ekspor", " Filipina &amp; Australia")]
+    trust = "".join(f"<span><b>{a}</b>{b}</span>" for a, b in tr)
+    testi = ""
+    if lp.get("testi"):
+        q, n, r = lp["testi"]
+        testi = f'<figure class="lp-testi"><blockquote>“{E(q)}”</blockquote><figcaption><b>{E(n)}</b><br>{E(r)}</figcaption></figure>'
     title = f"{lp['name']} | Plus 'Tra"
     return path, f'''<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4H6TQDCKC"></script>
@@ -137,7 +147,8 @@ def page(lp):
   <p class="lead">{E(lp['lead'])}</p>
   <ul class="lp-bul">{"".join(f"<li>{E(b)}</li>" for b in lp['bullets'])}</ul>
   <div class="cta" style="margin-top:22px"><a class="btn btn-wa lp-wa" href="{E(wa)}" target="_blank" rel="noopener">{WAICO}Tanya harga via WhatsApp</a><a class="btn btn-ghost" href="#sampel">Minta sampel ↓</a></div>
-  <div class="lp-trust"><span><b>25+</b> tahun, sejak 2000</span><span><b>80 ton</b>/hari kapasitas</span><span><b>Ekspor</b> Filipina &amp; Australia</span></div>
+  <div class="lp-trust">{trust}</div>
+  {testi}
   {note}
  </div>
  {form_html(lp['material'])}
