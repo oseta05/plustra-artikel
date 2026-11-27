@@ -7,3 +7,11 @@ Isi publik (sama dengan yang tampil di website). Jangan simpan password, token, 
 - `tools/build.py` membangun `site/`
 - `site/` hasil yang disalin server ke website
 - `TOPIK.md` antrian topik, `PANDUAN-ARTIKEL.md` aturan penulisan
+
+## Isi site/
+- `site/artikel/` artikel (dibangun `tools/build.py`)
+- `site/produk/` halaman produk (`tools/produk_build.py`)
+- `site/lp/` landing page Google Ads, noindex (`tools/lp.py`)
+- `site/assets/lp.js` tombol WA + form sampel + pelacakan konversi
+
+Server menjalankan cron tiap jam: `git pull` lalu menyalin isi `site/` ke `public_html/` (hanya menambah/menimpa, tidak menghapus).
