@@ -9,7 +9,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 ## Antrian
 
 - [x] 2026-11-27 water-base-solvent-base-oil-base-finishing-kayu (edukasi, Finishing kayu)
-- [ ] (edukasi, Cat tembok & bangunan) 7 penyebab dak beton bocor dan cara mencegahnya sebelum musim hujan
+- [x] 2026-11-28 penyebab-dak-beton-bocor-cara-mencegah (edukasi, Cat tembok & bangunan)
 - [ ] (edukasi, Finishing kayu) NC, PU, atau acid curing: memilih lacquer untuk pabrik mebel
 - [ ] (edukasi, Cat tahan api) Apa itu cat intumescent dan bagaimana cara kerjanya melindungi baja
 - [ ] (produk, Plus 'Tra) Kenapa mock-up sebelum produksi menghemat biaya proyek finishing
