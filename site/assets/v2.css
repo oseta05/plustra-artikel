@@ -395,3 +395,15 @@ summary{font-family:var(--disp);font-stretch:108%;letter-spacing:-.005em}
 .h3-grid{align-items:center}
 @media (max-width:1000px){.h3-grid{align-items:stretch}.sh,.h3-cred,.h3-links{width:100%}.sh-head{gap:12px}}
 @media (max-width:600px){.h3-links span{display:none}.h3-links{flex-direction:column;align-items:flex-start;gap:4px}}
+
+/* pass 5: visi/misi rapi + judul hero halaman dalam seimbang */
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:clamp(48px,6vw,80px);border-top:2px solid var(--ink)}
+.vm-col{padding:22px 28px 6px 0}
+.vm-col+.vm-col{padding-left:28px;border-left:1px solid var(--line)}
+.vm-vis{margin:14px 0 0;font-family:var(--disp);font-stretch:118%;font-weight:900;font-size:clamp(1.7rem,3vw,2.6rem);line-height:1.02;letter-spacing:-.03em;color:var(--ink);text-wrap:balance}
+.vm-vis em{font-style:normal;color:var(--red)}
+.vm-mis{margin:14px 0 0;padding:0;list-style:none;counter-reset:m;display:grid;gap:14px}
+.vm-mis li{counter-increment:m;display:grid;grid-template-columns:44px 1fr;gap:12px;font-weight:600;font-size:1.02rem;line-height:1.45;color:var(--ink)}
+.vm-mis li:before{content:"0" counter(m);font-family:var(--disp);font-stretch:125%;font-weight:900;font-size:1.05rem;color:var(--red);padding-top:2px}
+.hero:not(.hero2) h1,.h2-title,h2{text-wrap:balance}
+@media (max-width:760px){.vm{grid-template-columns:1fr}.vm-col{padding:20px 0 4px}.vm-col+.vm-col{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:16px}}
