@@ -45,6 +45,23 @@ KAT_COLOR = {"Finishing kayu": "--org", "Cat tembok & bangunan": "--blu", "Cat t
              "Metal & multi substrate": "--grn", "Bisnis & proyek": "--ink", "Plus 'Tra": "--red"}
 BULAN = "Januari Februari Maret April Mei Juni Juli Agustus September Oktober November Desember".split()
 
+# Desain v2 "Panel uji" (30 Nov 2026). Ubah ke False lalu jalankan tools/situs.py untuk kembali ke tampilan lama.
+V2 = True
+V2_HEAD = ('<!--v2--><link rel="preload" href="/assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>'
+           '<link rel="stylesheet" href="/assets/v2.css?v=1"><!--/v2-->')
+V2_BODY = ('<!--v2--><script src="/assets/vendor/gsap.min.js" defer></script><script src="/assets/vendor/ScrollTrigger.min.js" defer></script>'
+           '<script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/v2.js?v=1" defer></script><!--/v2-->')
+
+
+def v2(t):
+    t = re.sub(r'<!--v2-->.*?<!--/v2-->\n?', '', t, flags=re.S)
+    if not V2:
+        return t
+    t = t.replace('</head>', V2_HEAD + '\n</head>', 1)
+    i = t.rfind('</body>')
+    return t[:i] + V2_BODY + '\n' + t[i:] if i != -1 else t
+
+
 ART_ITEM_ID = ('<a href="/artikel/" role="menuitem" style="--c:var(--blu)"><i></i><span><b>Artikel &amp; panduan</b>'
                '<small>Tips finishing dan cat</small></span></a>')
 ART_ITEM_EN = ('<a href="/artikel/" role="menuitem" style="--c:var(--blu)"><i></i><span><b>Articles &amp; guides</b>'
@@ -157,6 +174,7 @@ def refresh(verbose=True):
         t = fix_menu(t0, path, home=(path == "/"))
         if path == "/":
             t = fill_jalur(t, arts)
+        t = v2(t)
         if path != "/" and kats != "skip":
             judul = None
             if kats:
@@ -172,10 +190,15 @@ def refresh(verbose=True):
         if not os.path.exists(f):
             continue
         t0 = open(f, encoding="utf-8").read()
-        t = put_block(t0, terkait_block(arts, kats, None))
+        t = v2(put_block(t0, terkait_block(arts, kats, None)))
         if t != t0:
             open(f, "w", encoding="utf-8").write(t)
             done.append(f"/produk/{slug}/")
+    # artikel & LP juga ikut tampilan v2
+    for f in glob.glob(os.path.join(SITE, "artikel", "**", "index.html"), recursive=True) + glob.glob(os.path.join(SITE, "lp", "*", "index.html")):
+        t0 = open(f, encoding="utf-8").read(); t = v2(t0)
+        if t != t0:
+            open(f, "w", encoding="utf-8").write(t); done.append(f)
     if verbose:
         print(f"situs: {len(done)} halaman diperbarui")
     return done
