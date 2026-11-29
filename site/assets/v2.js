@@ -104,6 +104,60 @@
   }
 
   /* =====================================================================
+     HASIL DI LAPANGAN (hero beranda): tab + putar otomatis
+     ===================================================================== */
+  var sh = document.getElementById("sh");
+  if (sh) showcase(sh);
+  function showcase(root) {
+    var slides = root.querySelectorAll(".sh-slide"), tabs = root.querySelectorAll(".sh-tab");
+    var pauseBtn = document.getElementById("sh-pause");
+    var cur = 0, DUR = 6, t = 0, paused = RM, hover = false, visible = true, prev = -1;
+    function bar(i, p) { var b = tabs[i] && tabs[i].querySelector(".sh-bar"); if (b) b.style.transform = "scaleX(" + p + ")"; }
+    function go(i, user) {
+      i = (i + slides.length) % slides.length;
+      if (i === cur && user) return;
+      slides.forEach(function (s) { s.classList.remove("out"); });
+      if (i !== cur) { slides[cur].classList.add("out"); prev = cur; }
+      slides[cur].classList.remove("on");
+      bar(cur, 0);
+      cur = i; t = 0;
+      slides[cur].classList.add("on");
+      slides.forEach(function (s, k) { s.setAttribute("aria-hidden", k === cur ? "false" : "true"); });
+      tabs.forEach(function (b, k) { var on = k === cur; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); b.tabIndex = on ? 0 : -1; });
+      if (prev > -1) { var pv = prev; setTimeout(function () { if (pv !== cur) slides[pv].classList.remove("out"); }, 1150); }
+      var nx = slides[(cur + 1) % slides.length].querySelector("img"); if (nx && nx.loading === "lazy") nx.loading = "eager";
+      if (user && window.gtag) gtag("event", "hero_proyek_dipilih", { proyek: (slides[cur].querySelector("b") || {}).textContent });
+    }
+    tabs.forEach(function (b, k) {
+      b.addEventListener("click", function () { go(k, true); });
+      b.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); var n = (k + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length; go(n, true); tabs[n].focus(); }
+      });
+    });
+    function setPause(p) {
+      paused = p; if (pauseBtn) { pauseBtn.setAttribute("aria-pressed", p); var sp = pauseBtn.querySelector("span"); var en = doc.lang === "en";
+        if (sp) { sp.setAttribute("data-id", p ? "Putar" : "Jeda"); sp.setAttribute("data-en", p ? "Play" : "Pause"); sp.textContent = en ? (p ? "Play" : "Pause") : (p ? "Putar" : "Jeda"); } }
+    }
+    if (pauseBtn) pauseBtn.addEventListener("click", function () { setPause(!paused); });
+    root.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hover = true; });
+    root.addEventListener("pointerleave", function () { hover = false; });
+    root.addEventListener("focusin", function () { hover = true; });
+    root.addEventListener("focusout", function () { hover = false; });
+    // geser di HP
+    var sx = null, stage = root.querySelector(".sh-stage");
+    stage.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener("touchend", function (e) { if (sx === null) return; var dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1), true); sx = null; });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; }).observe(root);
+    go(0); setPause(paused);
+    function step(dt) {
+      if (paused || hover || !visible) return;
+      t += dt; bar(cur, Math.min(1, t / DUR));
+      if (t >= DUR) go(cur + 1);
+    }
+    if (G) G.ticker.add(function (time, dtms) { step(Math.min(dtms, 100) / 1000); });
+  }
+
+  /* =====================================================================
      PANEL UJI
      ===================================================================== */
   var board = document.getElementById("uji-cv");

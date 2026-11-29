@@ -46,3 +46,9 @@ TENTANG / produk / alat / layanan / proyek / ekspor (ink chapter) / sertifikat /
 ## Pass 3 (30 Nov, riset)
 - Acuan: Q-Industrial (produsen coating industri, Awwwards SOTD 7,26) dan panduan situs jasa cat: foto proyek asli ditampilkan besar, permukaan/industri sebagai teaser visual, testimoni dekat CTA.
 - Ditambah: seksi `#lapangan` (foto asli Bulgari, Alila, Auriga, Sekolah Rakyat; grid editorial di layar gelap; foto "dikuas" masuk + parallax halus), kutipan Vaughan Benz besar, perbaikan kontras.
+
+## Pass 4 (30 Nov, masukan Jose)
+- Hero panel-cat dihapus (dinilai kurang relevan). Diganti showcase "Hasil di lapangan / Finishes in the field": 4 proyek nyata (Bulgari, Alila, Auriga, Sekolah Rakyat) dengan tab aplikasi, putar otomatis 6 dtk + bar progres, tombol Jeda, geser di HP, panah keyboard. Transisi foto tetap "dikuas" (clip-path kiri ke kanan).
+- Baris kredensial untuk buyer luar negeri (Ekspor, Warna custom, Uji api) + link ke /export/ (English).
+- Bahasa otomatis: browser non-Indonesia/Melayu langsung tampil English (pilihan manual tetap disimpan).
+- Tidak ada lagi seksi berlatar hitam penuh: galeri #lapangan dihapus (fotonya pindah ke hero), #alat, marquee, dan band CTA halaman dalam jadi terang. Hitam hanya di footer.
