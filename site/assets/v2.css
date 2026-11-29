@@ -1,0 +1,192 @@
+/* Plus 'Tra v2 — "Panel uji" (30 Nov 2026). Dimuat SETELAH CSS lama; lihat DESIGN.md.
+   Rollback: hapus <link v2.css> + <script v2.js> (tools/situs.py V2=False) atau kembalikan branch versi-lama-2026-11-30. */
+:root{
+ --ground:#F4EFE6;--ink:#16131C;--mut:#5E5A66;--line:#E2DACB;--red:#D11F1F;--red-d:#A81818;
+ --bg:#F4EFE6;--card:#FBF8F2;--rad:4px;--shadow:none;
+ --ease:cubic-bezier(.22,1,.36,1);
+ --disp:"Archivo","DM Sans",system-ui,sans-serif;
+ --pad:clamp(72px,10vw,140px);
+}
+html{background:var(--ground)}
+body{background:var(--ground);color:var(--ink);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:999;background:var(--ink);color:#fff;padding:10px 16px;font-weight:800;transition:top .2s}
+.skip:focus{top:12px}
+
+/* ---------- type ---------- */
+h1,h2,.h2-title,.stat .n,.tk-head h2,.band h2,.j-head h2{font-family:var(--disp);font-stretch:125%;letter-spacing:-.035em}
+h2{font-weight:900;font-size:clamp(2.1rem,5.2vw,4.2rem);line-height:.95;margin:14px 0 18px}
+h3{letter-spacing:-.01em}
+.lead{font-size:clamp(1.04rem,1.3vw,1.18rem);line-height:1.55;color:var(--mut)}
+.eyebrow{font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:.74rem;letter-spacing:.16em;color:var(--ink);gap:10px}
+.eyebrow:before{width:28px;height:3px;border-radius:0;background:var(--red)}
+
+/* ---------- progress strip (pelangi merek = informasi posisi baca) ---------- */
+.v2-prog{position:fixed;left:0;top:0;height:3px;width:100%;z-index:80;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#D11F1F,#F15A08,#FBB405,#0B9651,#0D66E1,#7B3DB2);pointer-events:none}
+.rainbow{height:3px}
+
+/* ---------- header ---------- */
+header{background:rgba(244,239,230,.86);border-bottom:1px solid var(--line);transition:translate .45s var(--ease)}
+header.v2-hide{translate:0 -100%}
+.nav{height:68px}
+.menu{font-family:var(--disp);font-stretch:110%;font-size:.86rem!important;letter-spacing:.04em;text-transform:uppercase;font-weight:800}
+.menu a:after,.dd-btn:after{height:2px;border-radius:0}
+.dd-panel{border-radius:6px;border-color:var(--line);box-shadow:0 30px 60px -20px rgba(22,19,28,.35);background:#FBF8F2;text-transform:none;letter-spacing:0;font-family:"DM Sans",system-ui,sans-serif}
+.dd-panel a{border-radius:4px}
+.lang{border-radius:999px}
+
+/* ---------- buttons: isian "dikuas" dari kiri ---------- */
+.btn{position:relative;isolation:isolate;overflow:hidden;border-radius:999px;font-weight:800;letter-spacing:.005em;transition:color .35s var(--ease),border-color .35s var(--ease),translate .35s var(--ease)}
+.btn:before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease)}
+.btn:hover,.btn:focus-visible{transform:none;box-shadow:none;translate:0 -2px}
+.btn:hover:before,.btn:focus-visible:before{transform:scaleX(1)}
+.btn:active{translate:0 0}
+.btn-ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{color:#fff}
+.btn-wa:before{background:#0a7a3e}
+.btn-red:before,.qbadge:before{background:var(--ink)}
+.btn-light:before{background:var(--red)}
+.btn-light:hover{color:#fff}
+@media (hover:none){.btn:hover:before{transform:scaleX(0)}.btn-ghost:hover{color:var(--ink)}}
+
+/* ---------- reveal "dikuas" (diaktifkan JS; tanpa JS semua terlihat) ---------- */
+.v2 [data-brush]{clip-path:inset(-.15em 100% -.2em 0)}
+.v2 [data-brush].brushed{clip-path:inset(-.15em -.1em -.2em 0);transition:clip-path 1s var(--ease)}
+.v2 [data-intro]{opacity:0;translate:0 18px}
+.v2 .intro-in [data-intro],.v2 [data-intro].in{opacity:1;translate:0 0;transition:opacity .9s var(--ease),translate .9s var(--ease)}
+.reveal{transition:opacity .8s var(--ease),transform .8s var(--ease)}
+
+/* =====================================================================
+   BERANDA
+   ===================================================================== */
+.hero2{padding:clamp(28px,5vw,64px) 0 30px;overflow:visible}
+.hero2-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.h2-eb{display:flex;flex-wrap:wrap;gap:6px 14px}
+.h2-loc{color:var(--mut);font-weight:700}
+.h2-loc:before{content:"·";margin-right:14px;color:var(--line)}
+.h2-title{font-weight:900;font-size:clamp(3.3rem,8.6vw,8.4rem);line-height:.86;margin:22px 0 26px;margin-left:-.05em}
+.h2-title .ln{display:block;overflow:hidden;padding:0 .04em .06em 0;margin-bottom:-.06em}
+.h2-title .ln>span{display:inline-block}
+.h2-title .red{color:var(--red)}
+.v2 .h2-title .ln>span{translate:0 105%}
+.v2 .intro-in .h2-title .ln>span{translate:0 0;transition:translate 1.1s var(--ease)}
+.v2 .intro-in .h2-title .ln:nth-child(2)>span{transition-delay:.07s}.v2 .intro-in .h2-title .ln:nth-child(3)>span{transition-delay:.14s}.v2 .intro-in .h2-title .ln:nth-child(4)>span{transition-delay:.21s}
+.h2-lead{max-width:540px;margin-bottom:26px}
+.h2-lead b{color:var(--ink)}
+.hero2 .cta{gap:10px}
+.hero2 .proof{border-top:1px solid var(--line);margin-top:30px}
+
+/* panel uji */
+.uji{position:relative;margin:0;display:flex;flex-direction:column;gap:0;align-self:stretch}
+.uji-board{position:relative;aspect-ratio:5/4;width:100%;background:#cfa77a;overflow:hidden;border-radius:2px;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 40px 70px -40px rgba(22,19,28,.55);cursor:crosshair;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.uji-board:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+#uji-cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.uji-hint{position:absolute;left:16px;bottom:16px;margin:0;display:flex;align-items:center;gap:10px;background:rgba(22,19,28,.82);color:#fff;font-weight:700;font-size:.85rem;padding:9px 14px 9px 12px;border-radius:999px;pointer-events:none;transition:opacity .5s var(--ease),translate .5s var(--ease)}
+.uji-hint:before{content:"";width:22px;height:10px;border-radius:2px 6px 6px 2px;background:linear-gradient(90deg,#c9a27a 0 30%,var(--uc,#D11F1F) 30%);animation:ujiH 2.4s var(--ease) infinite}
+@keyframes ujiH{0%{translate:-4px 0}50%{translate:4px 0}100%{translate:-4px 0}}
+.uji.used .uji-hint{opacity:0;translate:0 8px}
+.uji-label{background:#FBF8F2;border:1px solid var(--line);border-top:0;padding:16px 18px 14px;font-size:.88rem}
+.uji-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:10px;font-family:var(--disp);font-stretch:125%;text-transform:uppercase}
+.uji-head b{font-weight:900;font-size:1rem;letter-spacing:.02em}
+.uji-head span{font-size:.72rem;font-weight:700;letter-spacing:.12em;color:var(--mut)}
+.uji-spec{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
+.uji-spec div{border-left:2px solid var(--line);padding-left:10px}
+.uji-spec dt{font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.uji-spec dd{margin:2px 0 0;font-weight:800;font-size:.95rem;line-height:1.2;background:none!important;color:var(--ink)!important;padding:0!important;min-width:0!important}
+.uji-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+.uji-sub{font:inherit;font-weight:800;font-size:.82rem;padding:8px 14px;min-height:36px;border:1.5px solid var(--ink);background:transparent;border-radius:999px;cursor:pointer;color:var(--ink);transition:background .3s var(--ease),color .3s var(--ease)}
+.uji-sub:hover{background:rgba(22,19,28,.08)}
+.uji-sub.on{background:var(--ink);color:#fff}
+.uji-sw{width:34px;height:34px;border-radius:50%;border:0;background:var(--sw);cursor:pointer;position:relative;transition:scale .3s var(--ease)}
+.uji-sw:after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--ink);opacity:0;scale:.8;transition:opacity .3s var(--ease),scale .3s var(--ease)}
+.uji-sw:hover{scale:1.1}
+.uji-sw.on:after{opacity:1;scale:1}
+.uji-reset{margin-left:auto;font:inherit;font-weight:800;font-size:.82rem;background:none;border:0;border-bottom:2px solid currentColor;padding:4px 0;cursor:pointer;color:var(--mut)}
+.uji-reset:hover{color:var(--red)}
+.uji-note{margin:10px 0 0;color:var(--mut);font-size:.78rem}
+
+/* stats = label kaleng */
+.hero2 .stats{margin-top:clamp(40px,6vw,80px);gap:0;grid-template-columns:repeat(5,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.stat{background:transparent;border:0;border-left:1px solid var(--line);border-radius:0;padding:18px 18px 20px;box-shadow:none}
+.stat:first-child{border-left:0;padding-left:0}
+.stat .n{font-size:clamp(2.2rem,4vw,3.4rem);font-weight:900;color:var(--ink);line-height:.9}
+.stat .n:after{content:"";display:block;width:26px;height:4px;background:var(--c);margin-top:12px}
+.stat>span{font-size:.84rem;color:var(--mut)}
+
+/* marquee proyek */
+.marq{background:var(--ink);padding:20px 0;border:0}
+.marq-in{font-family:var(--disp);font-stretch:125%;font-weight:900;font-size:clamp(1.1rem,2vw,1.6rem);text-transform:uppercase;letter-spacing:-.01em;gap:54px}
+.marq-in span:before{content:"+ ";color:var(--red)}
+
+/* sections rhythm */
+main>section,body>section{padding:var(--pad) 0}
+.hero2+.marq{margin-top:0}
+#mulai{padding-top:var(--pad)}
+.j-card,.card,.proj,details,.form,.tk-card{border-radius:var(--rad);box-shadow:none}
+.j-card{background:#FBF8F2;border-color:var(--line)}
+.j-card:before{height:4px}
+.j-card:after{display:none}
+.j-card:hover{translate:0 -4px;transform:none;box-shadow:0 30px 50px -30px rgba(22,19,28,.45)}
+.j-card h3{font-family:var(--disp);font-stretch:118%;font-size:1.35rem;letter-spacing:-.02em}
+.card{background:#FBF8F2;border:1px solid var(--line)}
+.card .ic{border-radius:4px}
+.proj{background:#FBF8F2;border:1px solid var(--line);transition:translate .5s var(--ease),box-shadow .5s var(--ease)}
+.proj:hover{translate:0 -4px;box-shadow:0 30px 50px -30px rgba(22,19,28,.45)}
+.proj .ph{overflow:hidden}
+.proj .ph img{transition:scale 1.1s var(--ease)}
+.proj:hover .ph img{scale:1.06}
+.proj h4{font-family:var(--disp);font-stretch:115%;letter-spacing:-.02em}
+.tab{border-width:1.5px;font-weight:800}
+.tools-bg{background:var(--ink)}
+.ttab{border-radius:999px}
+.panel{border-radius:6px}
+.feat{border-radius:6px}
+.cp-box{border-radius:6px}
+details{background:#FBF8F2}
+details[open]{border-color:var(--ink)}
+.timeline:before{border-radius:0}
+.form{border-radius:6px}
+.form input,.form select,.form textarea{border-radius:4px}
+
+/* =====================================================================
+   HALAMAN DALAM (halaman.css)
+   ===================================================================== */
+.hero:not(.hero2) h1{font-weight:900;font-size:clamp(2.6rem,6.6vw,5.6rem);line-height:.9;margin:16px 0 20px}
+.hero:not(.hero2) .hl{color:var(--red)}
+.crumbs{font-size:.82rem;font-weight:700;letter-spacing:.02em}
+.hero-vis{border-radius:4px}
+.stats-sec .stat{border-top:0}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.band{background:var(--ink)}
+.band h2{color:#fff}
+.chip{border-radius:999px;background:transparent;border:1.5px solid var(--line)}
+.rel a,.acard{border-radius:4px;transition:translate .4s var(--ease),box-shadow .4s var(--ease)}
+.rel a:hover,.acard:hover{translate:0 -3px;box-shadow:0 24px 40px -26px rgba(22,19,28,.45)}
+footer{background:var(--ink)}
+footer h4{font-family:var(--disp);font-stretch:118%;letter-spacing:-.01em}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+ .hero2-grid{grid-template-columns:1fr}
+ .uji{order:2}
+ .h2-title{font-size:clamp(3.2rem,15vw,6rem)}
+ .hero2 .stats{grid-template-columns:repeat(3,1fr)}
+ .stat:nth-child(4){border-left:0;padding-left:0}
+}
+@media (max-width:600px){
+ body{font-size:16px}
+ .uji-board{aspect-ratio:4/3.4}
+ .uji-spec{grid-template-columns:1fr 1fr}
+ .uji-spec div:last-child{grid-column:span 2}
+ .hero2 .stats{grid-template-columns:1fr 1fr}
+ .stat,.stat:nth-child(4){border-left:0;padding-left:0;border-top:1px solid var(--line)}
+ .stat:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+ .marq-in{gap:30px}
+}
+@media (prefers-reduced-motion:reduce){
+ .v2 [data-brush],.v2 [data-intro],.v2 .h2-title .ln>span{clip-path:none!important;opacity:1!important;translate:none!important;transition:none!important}
+ .uji-hint:before{animation:none}
+ header{transition:none}
+}
