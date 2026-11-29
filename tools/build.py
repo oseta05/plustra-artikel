@@ -147,6 +147,9 @@ def main():
         if os.path.basename(os.path.dirname(d)) not in keep:
             import shutil; shutil.rmtree(d)
     print(f"OK: {len(arts)} artikel")
+    # menu, footer, dan blok "Panduan terkait" di halaman utama ikut diperbarui
+    import situs
+    situs.refresh()
 
 if __name__ == "__main__":
     main()

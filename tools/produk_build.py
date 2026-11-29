@@ -20,3 +20,5 @@ for p in PRODUK:
     d = os.path.join(OUT, path.strip("/")); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(h)
 print("Produk OK:", len(PRODUK))
+import situs
+situs.refresh()
