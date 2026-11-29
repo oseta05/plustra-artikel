@@ -47,8 +47,7 @@ BULAN = "Januari Februari Maret April Mei Juni Juli Agustus September Oktober No
 
 # Desain v2 "Panel uji" (30 Nov 2026). Ubah ke False lalu jalankan tools/situs.py untuk kembali ke tampilan lama.
 V2 = True
-V2_HEAD = ('<!--v2--><link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>'
-           '<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&amp;display=swap" rel="stylesheet">'
+V2_HEAD = ('<!--v2--><link rel="preload" href="/assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>'
            '<link rel="stylesheet" href="/assets/v2.css?v=1"><!--/v2-->')
 V2_BODY = ('<!--v2--><script src="/assets/vendor/gsap.min.js" defer></script><script src="/assets/vendor/ScrollTrigger.min.js" defer></script>'
            '<script src="/assets/vendor/lenis.min.js" defer></script><script src="/assets/v2.js?v=1" defer></script><!--/v2-->')

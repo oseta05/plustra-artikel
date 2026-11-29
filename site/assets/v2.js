@@ -172,7 +172,7 @@
       c.clearRect(0, 0, W, H);
       c.drawImage(raw, 0, 0);
       var teak = color === "#6B3F1D";
-      c.globalAlpha = teak ? .62 : .9; c.fillStyle = color; c.fillRect(0, 0, W, H);
+      c.globalAlpha = teak ? .62 : .94; c.fillStyle = color; c.fillRect(0, 0, W, H);
       c.globalAlpha = teak ? .55 : .22; c.globalCompositeOperation = "overlay"; c.drawImage(raw, 0, 0);
       c.globalCompositeOperation = "source-over"; c.globalAlpha = 1;
       var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "rgba(255,255,255,.16)"); g.addColorStop(.5, "rgba(255,255,255,0)"); g.addColorStop(1, "rgba(0,0,0,.12)");
@@ -181,11 +181,11 @@
     function makeBrush() {
       var d = R * 2; brush.width = brush.height = stamp.width = stamp.height = d;
       var b = brush.getContext("2d"), r = rnd(7);
-      var g = b.createRadialGradient(R, R, R * .2, R, R, R);
-      g.addColorStop(0, "rgba(0,0,0,1)"); g.addColorStop(.72, "rgba(0,0,0,.95)"); g.addColorStop(1, "rgba(0,0,0,0)");
+      var g = b.createRadialGradient(R, R, R * .5, R, R, R);
+      g.addColorStop(0, "rgba(0,0,0,1)"); g.addColorStop(.86, "rgba(0,0,0,1)"); g.addColorStop(1, "rgba(0,0,0,0)");
       b.fillStyle = g; b.fillRect(0, 0, d, d);
       b.globalCompositeOperation = "destination-out"; // bulu kuas: garis tipis kosong
-      for (var i = 0; i < 26; i++) { b.fillStyle = "rgba(0,0,0," + (.15 + r() * .35) + ")"; b.fillRect(0, r() * d, d, Math.max(1, r() * 2.2 * DPR)); }
+      for (var i = 0; i < 34; i++) { b.fillStyle = "rgba(0,0,0," + (.1 + r() * .25) + ")"; b.fillRect(0, r() * d, d, Math.max(1, r() * 1.6 * DPR)); }
       b.globalCompositeOperation = "source-over";
     }
 

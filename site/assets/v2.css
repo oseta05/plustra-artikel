@@ -1,10 +1,12 @@
 /* Plus 'Tra v2 — "Panel uji" (30 Nov 2026). Dimuat SETELAH CSS lama; lihat DESIGN.md.
    Rollback: hapus <link v2.css> + <script v2.js> (tools/situs.py V2=False) atau kembalikan branch versi-lama-2026-11-30. */
+@font-face{font-family:"PT Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(/assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2-variations"),url(/assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2")}
+@font-face{font-family:"DM Sans";font-style:normal;font-display:swap;font-weight:100 1000;src:url(/assets/fonts/dm-sans-latin-opsz-normal.woff2) format("woff2-variations"),url(/assets/fonts/dm-sans-latin-opsz-normal.woff2) format("woff2")}
 :root{
  --ground:#F4EFE6;--ink:#16131C;--mut:#5E5A66;--line:#E2DACB;--red:#D11F1F;--red-d:#A81818;
  --bg:#F4EFE6;--card:#FBF8F2;--rad:4px;--shadow:none;
  --ease:cubic-bezier(.22,1,.36,1);
- --disp:"Archivo","DM Sans",system-ui,sans-serif;
+ --disp:"PT Archivo","DM Sans",system-ui,sans-serif;
  --pad:clamp(72px,10vw,140px);
 }
 html{background:var(--ground)}
@@ -32,6 +34,7 @@ header{background:rgba(244,239,230,.86);border-bottom:1px solid var(--line);tran
 header.v2-hide{translate:0 -100%}
 .nav{height:68px}
 .menu{font-family:var(--disp);font-stretch:110%;font-size:.86rem!important;letter-spacing:.04em;text-transform:uppercase;font-weight:800}
+.dd-btn{text-transform:inherit;letter-spacing:inherit;font-family:inherit}
 .menu a:after,.dd-btn:after{height:2px;border-radius:0}
 .dd-panel{border-radius:6px;border-color:var(--line);box-shadow:0 30px 60px -20px rgba(22,19,28,.35);background:#FBF8F2;text-transform:none;letter-spacing:0;font-family:"DM Sans",system-ui,sans-serif}
 .dd-panel a{border-radius:4px}
@@ -65,7 +68,7 @@ header.v2-hide{translate:0 -100%}
 .hero2-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
 .h2-eb{display:flex;flex-wrap:wrap;gap:6px 14px}
 .h2-loc{color:var(--mut);font-weight:700}
-.h2-loc:before{content:"·";margin-right:14px;color:var(--line)}
+.h2-loc:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--line);margin:0 12px 2px 0;vertical-align:middle}
 .h2-title{font-weight:900;font-size:clamp(3.3rem,8.6vw,8.4rem);line-height:.86;margin:22px 0 26px;margin-left:-.05em}
 .h2-title .ln{display:block;overflow:hidden;padding:0 .04em .06em 0;margin-bottom:-.06em}
 .h2-title .ln>span{display:inline-block}
@@ -167,6 +170,55 @@ details[open]{border-color:var(--ink)}
 footer{background:var(--ink)}
 footer h4{font-family:var(--disp);font-stretch:118%;letter-spacing:-.01em}
 
+
+/* ---------- pass 2: bagian tengah beranda ---------- */
+.tools-bg h2,.tools-bg h3,.band h2,.cp-box h2,.feat h2,.fire h2,.vm .box h3{color:#fff}
+.tools-bg .eyebrow,.band .eyebrow{color:#fff}
+section h3[style*="1.6rem"]{font-family:var(--disp);font-stretch:118%;font-weight:900;font-size:clamp(1.6rem,2.6vw,2.2rem)!important;letter-spacing:-.025em;margin-top:clamp(56px,7vw,96px)!important}
+.vm .box{border-radius:var(--rad);padding:34px}
+.vm .box h3{font-family:var(--disp);font-stretch:118%;font-size:clamp(1.4rem,2.2vw,1.9rem);letter-spacing:-.02em}
+.why{gap:0;border-top:2px solid var(--ink)}
+.why .card{background:transparent;border:0;border-right:1px solid var(--line);border-radius:0;padding:24px 22px 26px 0;margin-right:22px}
+.why .card:last-child{border-right:0;margin-right:0}
+.why .card .ic{background:transparent!important;width:auto;height:auto;justify-content:start;color:var(--red)}
+.why .card h3{font-family:var(--disp);font-stretch:112%;font-size:1.15rem}
+/* alur kerja: garis proses, bukan kartu */
+.flow{gap:0;position:relative;margin-top:36px}
+.flow:before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:var(--ink)}
+.step{background:transparent;border:0;border-radius:0;box-shadow:none;text-align:left;padding:0 18px 0 0}
+.step:hover{transform:none}
+.step .num{position:relative;margin:0 0 18px;width:56px;height:56px;border-radius:50%;background:var(--ground);color:var(--ink);border:2px solid var(--ink);font-family:var(--disp);font-stretch:125%;font-size:1.3rem;transition:background .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease)}
+.step:hover .num{background:var(--c);border-color:var(--c);color:#fff}
+.step b{font-family:var(--disp);font-stretch:112%;font-size:1.05rem}
+.who .card{border-top-width:4px;border-radius:var(--rad);background:#FBF8F2}
+.who .card h3{font-family:var(--disp);font-stretch:112%}
+.cat{border-radius:var(--rad);background:#FBF8F2;border-top-width:4px}
+.fire{border-radius:var(--rad)}
+.fire .big{font-family:var(--disp);font-stretch:125%;letter-spacing:-.03em}
+.hotels span{border-radius:999px}
+summary{font-family:var(--disp);font-stretch:108%;letter-spacing:-.005em}
+/* hover yang menjawab dengan gerak */
+.lang button{transition:background .3s var(--ease),color .3s var(--ease),translate .3s var(--ease)}
+.lang button:not(.on):hover{background:rgba(22,19,28,.1);translate:0 -1px}
+.uji-sub{transition:background .3s var(--ease),color .3s var(--ease),translate .3s var(--ease)}
+.uji-sub:not(.on):hover{translate:0 -2px}
+.uji-reset{transition:color .3s var(--ease),translate .3s var(--ease)}
+.uji-reset:hover{translate:0 -2px}
+.menu>a,.dd-btn{min-height:32px;display:inline-flex;align-items:center}
+.proof-s a{display:inline-flex;align-items:center;min-height:28px}
+@media (max-width:1000px){
+ .hero2 .h2c{display:contents}
+ .hero2-grid{display:flex;flex-direction:column;gap:0}
+ .h2-eb{order:1}.h2-title{order:2;margin-bottom:22px}.uji{order:3;margin-bottom:28px}.h2-lead{order:4}.hero2 .cta{order:5}.hero2 .proof{order:6}
+ .why{grid-template-columns:1fr 1fr}
+ .why .card:nth-child(2){border-right:0;margin-right:0}
+ .flow{grid-template-columns:1fr;gap:22px}
+ .flow:before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto}
+ .step{display:grid;grid-template-columns:56px 1fr;column-gap:16px;padding:0}
+ .step .num{grid-row:span 2;margin:0}
+}
+@media (max-width:600px){.why{grid-template-columns:1fr}.why .card{border-right:0;margin-right:0;border-bottom:1px solid var(--line)}}
+
 /* ---------- responsive ---------- */
 @media (max-width:1000px){
  .hero2-grid{grid-template-columns:1fr}
@@ -190,3 +242,7 @@ footer h4{font-family:var(--disp);font-stretch:118%;letter-spacing:-.01em}
  .uji-hint:before{animation:none}
  header{transition:none}
 }
+/* kontras (QA 30 Nov) */
+.tools-bg .eyebrow,.tools-bg .eyebrow span{color:#fff!important}
+.tools-bg .lead{color:#cfcad8}
+.dd-panel a small{color:var(--mut)}
