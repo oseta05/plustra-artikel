@@ -42,3 +42,7 @@ TENTANG / produk / alat / layanan / proyek / ekspor (ink chapter) / sertifikat /
 ## Genericness test
 - Hero gradient blob lama diganti panel uji (tidak umum, khas produsen cat).
 - Kartu dengan bayangan lembut diganti kartu bergaris kategori + label kaleng.
+
+## Pass 3 (30 Nov, riset)
+- Acuan: Q-Industrial (produsen coating industri, Awwwards SOTD 7,26) dan panduan situs jasa cat: foto proyek asli ditampilkan besar, permukaan/industri sebagai teaser visual, testimoni dekat CTA.
+- Ditambah: seksi `#lapangan` (foto asli Bulgari, Alila, Auriga, Sekolah Rakyat; grid editorial di layar gelap; foto "dikuas" masuk + parallax halus), kutipan Vaughan Benz besar, perbaikan kontras.

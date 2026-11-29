@@ -246,3 +246,61 @@ summary{font-family:var(--disp);font-stretch:108%;letter-spacing:-.005em}
 .tools-bg .eyebrow,.tools-bg .eyebrow span{color:#fff!important}
 .tools-bg .lead{color:#cfcad8}
 .dd-panel a small{color:var(--mut)}
+
+/* ---------- pass 3: "Di lapangan" (foto proyek asli) + kutipan besar ---------- */
+.lap{background:var(--ink);color:#fff}
+.lap h2{color:#fff;max-width:14ch}
+.lap .eyebrow{color:#fff}
+.lap .lead{color:#cfcad8}
+.lap-head{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:clamp(30px,4vw,56px)}
+.lap-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(80px,9vw,128px);gap:16px}
+.lap-a{grid-column:1/8;grid-row:span 5}
+.lap-b{grid-column:8/13;grid-row:span 3}
+.lap-c{grid-column:8/13;grid-row:span 3}
+.lap-d{grid-column:1/8;grid-row:span 3}
+.lap-item{position:relative;margin:0;overflow:hidden;border-radius:2px;background:#221e29;isolation:isolate}
+.lap-ph{position:absolute;inset:0}
+.lap-ph img{width:100%;height:100%;object-fit:cover;display:block;scale:1.04;transition:scale 1.4s var(--ease),filter .8s var(--ease);filter:saturate(.92)}
+.lap-item:hover .lap-ph img{scale:1.1;filter:saturate(1.1)}
+.lap-item:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,19,28,0) 45%,rgba(22,19,28,.88));pointer-events:none}
+.lap-item figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;gap:4px}
+.lap-item figcaption b{font-family:var(--disp);font-stretch:118%;font-weight:900;font-size:clamp(1.2rem,2vw,1.8rem);letter-spacing:-.025em;line-height:1}
+.lap-item figcaption span:last-child{color:#e4e0ea;font-size:.92rem;max-width:46ch;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s var(--ease),opacity .6s var(--ease)}
+.lap-item:hover figcaption span:last-child,.lap-item:focus-within figcaption span:last-child{max-height:5em;opacity:1}
+.lap-k{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#fff;display:inline-flex;align-items:center;gap:8px}
+.lap-k:before{content:"";width:18px;height:3px;background:var(--c)}
+.lap-foot{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:28px;color:#cfcad8;font-weight:600}
+.lap .btn-ghost{border-color:#fff;color:#fff}
+.lap .btn-ghost:before{background:#fff}
+.lap .btn-ghost:hover,.lap .btn-ghost:focus-visible{color:var(--ink)}
+/* reveal "dikuas" untuk foto */
+.v2 [data-wipe]{clip-path:inset(0 100% 0 0)}
+.v2 [data-wipe].wiped{clip-path:inset(0 0 0 0);transition:clip-path 1.2s var(--ease)}
+@media (hover:none){.lap-item figcaption span:last-child{max-height:5em;opacity:1}}
+@media (max-width:900px){
+ .lap-head{grid-template-columns:1fr}
+ .lap-grid{grid-template-columns:1fr;grid-auto-rows:auto}
+ .lap-a,.lap-b,.lap-c,.lap-d{grid-column:auto;grid-row:auto;aspect-ratio:4/3}
+ .lap-a{aspect-ratio:4/3.6}
+ .lap-item figcaption span:last-child{max-height:5em;opacity:1}
+}
+/* kutipan Vaughan Benz jadi besar */
+.quote{background:transparent;border:0;padding:0}
+.quote blockquote{font-family:var(--disp);font-stretch:112%;font-weight:800;font-size:clamp(1.6rem,3vw,2.5rem);line-height:1.08;letter-spacing:-.025em;color:var(--ink);position:relative;padding-top:42px}
+.quote blockquote:before{content:"\201C";position:absolute;left:-4px;top:-18px;font-size:5.5rem;line-height:1;color:var(--red)}
+.quote cite{display:block;margin-top:16px;font-style:normal;font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){.v2 [data-wipe]{clip-path:none!important}.lap-ph img{transition:none}}
+
+/* stagger untuk elemen .reveal lama (tanpa GSAP, supaya tidak bentrok) */
+.why .reveal:nth-child(2),.flow .reveal:nth-child(2),.j-grid .reveal:nth-child(2){transition-delay:.06s}
+.why .reveal:nth-child(3),.flow .reveal:nth-child(3),.j-grid .reveal:nth-child(3){transition-delay:.12s}
+.why .reveal:nth-child(4),.flow .reveal:nth-child(4),.j-grid .reveal:nth-child(4){transition-delay:.18s}
+.flow .reveal:nth-child(5){transition-delay:.24s}
+/* pass 3b */
+.lap h2{max-width:19ch}
+.quote blockquote:before{content:none}
+.quote blockquote{padding-top:0}
+.hotels span{background:transparent!important;border:1.5px solid var(--line);color:var(--ink)!important;padding:7px 13px}
+.dd-panel a small,a small{color:var(--mut)!important}
+.lap a small,.tools-bg a small,footer a small{color:inherit!important}
+#qlist li{color:var(--mut)!important}

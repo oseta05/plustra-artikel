@@ -79,10 +79,24 @@
     document.querySelectorAll("[data-brush]").forEach(function (h) { io.observe(h); });
   }
 
+  /* ---------- foto "dikuas" masuk + parallax halus ---------- */
+  var wipes = document.querySelectorAll("[data-wipe]");
+  if (RM || !("IntersectionObserver" in window)) wipes.forEach(function (w) { w.classList.add("wiped"); });
+  else {
+    var iow = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("wiped"); iow.unobserve(en.target); } });
+    }, { rootMargin: "0px 0px -10% 0px" });
+    wipes.forEach(function (w) { iow.observe(w); });
+    if (G && ST) wipes.forEach(function (w) {
+      var img = w.querySelector("img"); if (!img) return;
+      G.fromTo(img, { yPercent: -4 }, { yPercent: 4, ease: "none", scrollTrigger: { trigger: w, start: "top bottom", end: "bottom top", scrub: true } });
+    });
+  }
+
   /* ---------- kartu proyek / jalur: masuk bertahap ---------- */
   if (G && ST && !RM) {
     document.querySelectorAll(".j-grid, .tk-grid, .cards, .rel").forEach(function (grid) {
-      var kids = grid.children;
+      var kids = Array.prototype.filter.call(grid.children, function (k) { return !k.classList.contains("reveal"); });
       if (!kids.length) return;
       G.from(kids, { y: 36, opacity: 0, duration: .8, ease: "expo.out", stagger: .06,
         scrollTrigger: { trigger: grid, start: "top 85%", once: true } });
