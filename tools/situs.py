@@ -79,8 +79,9 @@ def terkait_block(arts, kats, judul_kat=None):
     if not sel:
         return ""
     head = "Panduan terkait" if cocok else "Panduan terbaru"
-    sub = (f"Bacaan singkat dari tim teknis seputar {E(judul_kat.lower())}." if (cocok and judul_kat)
-           else "Bacaan singkat dari tim teknis Plus 'Tra, terbit rutin.")
+    tepat = bool(kats) and any(a["kategori"] == kats[0] for a in sel)
+    sub = (f"Bacaan singkat dari tim teknis seputar {E(judul_kat.lower())}." if (tepat and judul_kat)
+           else "Bacaan singkat dari tim teknis Plus 'Tra untuk proyek finishing Anda.")
     cards = "".join(
         f'<a class="tk-card" href="/artikel/{a["slug"]}/" style="--c:var({KAT_COLOR.get(a["kategori"], "--red")})">'
         f'<small>{E(a["kategori"])} · {a.get("menit", 5)} menit baca</small><b>{E(a["title"])}</b>'
