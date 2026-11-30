@@ -12,7 +12,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-11-28 penyebab-dak-beton-bocor-cara-mencegah (edukasi, Cat tembok & bangunan)
 - [x] 2026-11-29 nc-pu-acid-curing-memilih-lacquer-pabrik-mebel (edukasi, Finishing kayu)
 - [x] 2026-11-30 cat-intumescent-cara-kerja-melindungi-baja (edukasi, Cat tahan api)
-- [ ] (produk, Plus 'Tra) Multi Substrate Coatings: satu produk untuk kayu, metal, dan lebih banyak permukaan
+- [x] 2026-12-01 multi-substrate-coatings-satu-produk-kayu-metal (produk, Plus 'Tra)
 - [ ] (produk, Plus 'Tra) Kenapa mock-up sebelum produksi menghemat biaya proyek finishing
 - [ ] (edukasi, Finishing kayu) Kenapa finishing kayu menguning dan cara mencegahnya
 - [ ] (edukasi, Cat tembok & bangunan) Cat tembok interior vs eksterior: beda dan cara memilih
