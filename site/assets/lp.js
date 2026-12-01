@@ -12,7 +12,8 @@ var ADS_LABEL_FORM = '';
  var tag=' [LP: '+lp+(src?' | '+src:'')+']';
  document.querySelectorAll('a.lp-wa').forEach(function(a){
   var u=new URL(a.href);u.searchParams.set('text',(u.searchParams.get('text')||'')+tag);a.href=u.toString();
-  a.addEventListener('click',function(){if(window.gtag)gtag('event','klik_whatsapp',{halaman:location.pathname,lp:lp});conv(ADS_LABEL_WA);});
+  var niat=a.getAttribute('data-niat')||(a.closest('.lp-bar')?'Bar bawah':(a.closest('.lp-top')?'Header':'Lainnya'));
+  a.addEventListener('click',function(){if(window.gtag)gtag('event','klik_whatsapp',{halaman:location.pathname,lp:lp,niat:niat});conv(ADS_LABEL_WA);});
  });
  var s=document.getElementById('f-send');
  s&&s.addEventListener('click',function(){

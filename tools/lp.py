@@ -23,7 +23,14 @@ LPS = [
  dict(slug="finishing-furniture", name="Finishing Furniture & Kayu", canon="/cat-furniture-kayu/",
   eyebrow="Untuk pabrik mebel & industri kayu",
   h1='Finishing furniture <span class="hl">kelas hotel bintang 5</span>, langsung dari pabrik',
-  lead="Stain, sealer, NC, PU, acid curing, water based, teak oil, sampai wax dari satu produsen di Yogyakarta. Dipercaya Vaughan Benz (Los Angeles, sejak 1986) selama 4 tahun untuk furniture proyek Hilton, Four Seasons, dan Grand Wailea.",
+  lead="Satu sistem finishing dari stain sampai top coat, diracik di pabrik kami di Yogyakarta. Warna disamakan dengan panel buyer Anda, mock-up disetujui dulu sebelum produksi.",
+  photo=("/img/proyek-vaughan-benz.jpg", "Furniture hotel hasil finishing Plus 'Tra untuk Vaughan Benz", "Furniture proyek hotel internasional · Vaughan Benz, 4 tahun"),
+  systems=["Wood stain", "Wood filler", "Sanding sealer", "NC lacquer", "PU 2K", "Acid curing", "Melamine", "Water based", "Teak oil", "Wax"],
+  intents=[("Minta harga NC / PU / water based", "Halo Plus 'Tra, saya dari pabrik/workshop furniture. Mohon daftar harga NC, PU, dan water based untuk finishing kayu."),
+           ("Samakan warna panel buyer", "Halo Plus 'Tra, saya punya panel/kode warna dari buyer dan ingin dibuatkan mock-up finishing yang sama."),
+           ("Konsultasi masalah finishing", "Halo Plus 'Tra, finishing di pabrik kami bermasalah (misalnya blushing, belang, atau warna tidak rata). Mohon dibantu tim teknis."),
+           ("Kirim sampel ke pabrik saya", "Halo Plus 'Tra, saya ingin minta sampel finishing untuk dicoba di lini produksi kami.")],
+  steps=[("Chat WhatsApp", "Ceritakan produk, jenis kayu, dan volume bulanan Anda."), ("Kirim panel / kode warna", "Panel buyer atau kode warna yang harus disamakan."), ("Mock-up disetujui", "Kami buat panel uji di kayu Anda untuk disetujui."), ("Produksi & pendampingan", "Batch dikirim, tim teknis bantu setting di lini Anda.")],
   trust=[("4 tahun", " mitra Vaughan Benz"), ("25+", " tahun, sejak 2000"), ("Ekspor", " Filipina &amp; Australia")],
   testi=("They are giving best results and quality of finishes to our products.", "Archelis Unabia", "Southeast Asia Operations Manager, Vaughan Benz Furniture"),
   bullets=["Water, solvent & oil base lengkap", "Custom warna sesuai sampel buyer", "Kapasitas warna custom 40 ton/hari"],
@@ -32,10 +39,17 @@ LPS = [
   material="Kayu / furniture",
   faq=[("Melayani pabrik di luar Yogyakarta?", "Ya, kami melayani pabrik furniture di seluruh Indonesia dan pesanan ekspor."), ("Bisa pesan dalam jumlah kecil dulu?", "Bisa. Mulai dari sampel dan pesanan kecil untuk uji coba di lini produksi.")]),
  dict(slug="cat-besi", name="Cat Besi & Metal", canon="/katalog/",
-  eyebrow="Untuk bengkel las, fabrikasi & industri metal",
-  h1='Cat <span class="hl">besi &amp; metal</span> langsung dari pabrik, bisa custom warna',
-  lead="Epoxy, PU, sampai water based untuk besi, baja, dan stainless. Cocok untuk pagar, kanopi, rangka, furniture besi, dan produk fabrikasi. Warna disamakan dengan sampel atau kode warna Anda.",
-  bullets=["Epoxy, PU & water based", "Custom warna sesuai sampel", "Bisa mulai dari pesanan kecil"],
+  eyebrow="Untuk fabrikasi, bengkel las produksi & industri metal",
+  h1='Cat <span class="hl">besi &amp; metal</span> untuk produksi, langsung dari pabrik',
+  lead="Epoxy, PU, dan water based untuk besi, baja, dan stainless di lini produksi Anda: rangka, konstruksi, furniture besi, dan produk fabrikasi. Warna disamakan dengan sampel atau kode warna Anda.",
+  photo=("/img/ember-hero.webp", "Kemasan cat industri Plus 'Tra", "Diproduksi di pabrik Plus 'Tra, Piyungan, Bantul"),
+  systems=["Epoxy", "PU (polyurethane)", "Water based", "Multi Substrate", "Custom warna", "Untuk stainless"],
+  intents=[("Minta harga epoxy / PU", "Halo Plus 'Tra, saya dari usaha fabrikasi/industri metal. Mohon daftar harga cat epoxy dan PU untuk besi."),
+           ("Samakan warna sampel", "Halo Plus 'Tra, saya ingin cat besi dengan warna sesuai sampel/kode warna kami."),
+           ("Cat untuk stainless", "Halo Plus 'Tra, kami produksi barang stainless dan butuh cat/coating yang cocok. Mohon dibantu."),
+           ("Konsultasi sistem cat", "Halo Plus 'Tra, saya butuh saran sistem cat besi (indoor/outdoor) untuk produksi kami.")],
+  steps=[("Chat WhatsApp", "Ceritakan produk, material, dan volume bulanan Anda."), ("Pilih sistem", "Tim teknis menyarankan epoxy, PU, atau water based."), ("Sampel & warna", "Panel sampel dengan warna Anda untuk disetujui."), ("Produksi & pendampingan", "Batch dikirim, cara aplikasi dibantu tim teknis.")],
+  bullets=["Epoxy, PU & water based", "Custom warna sesuai sampel", "Uji coba dulu sebelum order besar"],
   benefits=[("Pilihan sistem", "Epoxy, PU, atau water based sesuai pemakaian indoor maupun outdoor."), ("Custom warna", "Disamakan dengan sampel atau kode warna Anda."), ("Mock-up dulu", "Panel sampel disetujui sebelum produksi."), ("Water based tersedia", "Bau ringan, tanpa thinner, nyaman untuk area kerja tertutup."), ("Kapasitas besar", "80 ton/hari warna dasar, 40 ton/hari custom."), ("Tim teknis", "Membantu memilih sistem dan cara aplikasi di bengkel Anda.")],
   proof=[("Industri metal & stainless", "Memasok cat finishing untuk pembuat produk stainless dan fabrikasi metal."), ("25+ tahun", "Produsen cat & coating sejak 2000 untuk kayu, metal, rotan, dan properti."), ("Ekspor", "Produk Plus \'Tra dikirim ke Filipina & Australia.")],
   material="Metal",
@@ -94,6 +108,21 @@ CSS = """<style>
 .lp-form .hint{font-size:.8rem;color:#888;margin-top:10px}.lp-err{color:var(--red);font-size:.85rem;margin-top:8px;display:none}
 .lp-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
 .lp-bar{display:none}
+.lp-photo{margin:0;position:relative;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px rgba(23,20,31,.18);background:#eee;aspect-ratio:4/5}
+.lp-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.lp-photo figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(23,20,31,.78);color:#fff;font-size:.85rem;font-weight:600;padding:9px 12px;border-radius:12px;backdrop-filter:blur(4px)}
+.lp-intents{margin-top:24px}.lp-intents p{margin:0 0 8px;font-weight:800;font-size:.9rem}
+.lp-intents .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lp-intents a{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1.5px solid #cfeedd;background:#f2fbf6;border-radius:14px;color:#073b1d;font-weight:700;font-size:.92rem;line-height:1.25;text-decoration:none;transition:transform .15s,border-color .15s}
+.lp-intents a:hover{transform:translateY(-2px);border-color:#25D366}.lp-intents a .wa-ico{width:20px;height:20px;flex:none;color:#25D366}
+.lp-reply{margin-top:10px;font-size:.85rem;color:#666}.lp-reply b{color:#0B9651}
+.lp-sys{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.lp-sys span{padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:.9rem}
+.lp-steps{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.lp-steps li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 18px;counter-increment:s;position:relative}
+.lp-steps li:before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;margin-bottom:10px}
+.lp-steps b{display:block;margin-bottom:4px}.lp-steps span{color:var(--mut);font-size:.93rem}
+.lp-form-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+@media(max-width:860px){.lp-intents .grid{grid-template-columns:1fr}.lp-steps{grid-template-columns:1fr 1fr}.lp-form-grid{grid-template-columns:1fr}.lp-photo{aspect-ratio:16/11}}
 @media(max-width:860px){.lp-hero-grid{grid-template-columns:1fr}.lp-form .row{grid-template-columns:1fr}
 .lp-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;box-shadow:0 -4px 20px rgba(0,0,0,.12);padding:10px;gap:8px}
 .lp-bar a{flex:1;justify-content:center;padding:12px 8px;font-size:.95rem}body{padding-bottom:72px}.wa-float{display:none}}
@@ -129,6 +158,29 @@ def page(lp):
     if lp.get("testi"):
         q, n, r = lp["testi"]
         testi = f'<figure class="lp-testi"><blockquote>“{E(q)}”</blockquote><figcaption><b>{E(n)}</b><br>{E(r)}</figcaption></figure>'
+    def wa_link(t):
+        return "https://wa.me/62816650592?text=" + urllib.parse.quote(t, safe="")
+    intents = lp.get("intents") or [
+        ("Tanya harga", f"Halo Plus 'Tra, saya ingin info harga {lp['name']} untuk kebutuhan usaha/proyek saya."),
+        ("Minta sampel", f"Halo Plus 'Tra, saya ingin minta sampel {lp['name']}."),
+        ("Konsultasi teknis", f"Halo Plus 'Tra, saya ingin konsultasi teknis soal {lp['name']}.")]
+    intents_html = ('<div class="lp-intents"><p>Atau pilih kebutuhan Anda, pesan WhatsApp langsung siap kirim:</p><div class="grid">'
+                    + "".join(f'<a class="lp-wa" data-niat="{E(a)}" href="{E(wa_link(t))}" target="_blank" rel="noopener">{WAICO}{E(a)}</a>' for a, t in intents)
+                    + '</div><p class="lp-reply">Dibalas tim sales &amp; teknis di <b>jam kerja, Senin–Sabtu</b>.</p></div>')
+    steps = lp.get("steps") or [("Chat WhatsApp", "Ceritakan kebutuhan dan volume Anda."), ("Rekomendasi sistem", "Tim teknis menyarankan produk yang tepat."), ("Sampel & mock-up", "Disetujui sebelum produksi."), ("Kirim & dampingi", "Pengiriman dan pendampingan teknis.")]
+    steps_html = "".join(f"<li><b>{E(a)}</b><span>{E(b)}</span></li>" for a, b in steps)
+    sys_html = ""
+    if lp.get("systems"):
+        sys_html = '<div class="lp-sys">' + "".join(f"<span>{E(s)}</span>" for s in lp["systems"]) + "</div>"
+    if lp.get("photo"):
+        src, alt, cap = lp["photo"]
+        right = f'<figure class="lp-photo"><img src="{E(src)}" alt="{E(alt)}" width="800" height="1000" fetchpriority="high"><figcaption>{E(cap)}</figcaption></figure>'
+        form_sec = f'''<section class="sec" id="sampel-sec"><div class="wrap lp-form-grid"><div><span class="eyebrow">Cara kerja</span><h2>Dari chat sampai produksi</h2><ol class="lp-steps" style="grid-template-columns:1fr 1fr">{steps_html}</ol></div>{form_html(lp['material'])}</div></section>'''
+        steps_sec = ""
+    else:
+        right = form_html(lp['material'])
+        form_sec = ""
+        steps_sec = f'<section class="sec" style="padding-bottom:0"><div class="wrap"><span class="eyebrow">Cara kerja</span><h2>Dari chat sampai produksi</h2><ol class="lp-steps">{steps_html}</ol></div></section>'
     title = f"{lp['name']} | Plus 'Tra"
     return path, f'''<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4H6TQDCKC"></script>
@@ -155,15 +207,19 @@ def page(lp):
   <h1>{lp['h1']}</h1>
   <p class="lead">{E(lp['lead'])}</p>
   <ul class="lp-bul">{"".join(f"<li>{E(b)}</li>" for b in lp['bullets'])}</ul>
-  <div class="cta" style="margin-top:22px"><a class="btn btn-wa lp-wa" href="{E(wa)}" target="_blank" rel="noopener">{WAICO}Tanya harga via WhatsApp</a><a class="btn btn-ghost" href="#sampel">Minta sampel ↓</a></div>
+  <div class="cta" style="margin-top:22px"><a class="btn btn-wa lp-wa" data-niat="Tombol utama" href="{E(wa)}" target="_blank" rel="noopener">{WAICO}Chat WhatsApp sekarang</a><a class="btn btn-ghost" href="#sampel">Minta sampel ↓</a></div>
+  {intents_html}
   <div class="lp-trust">{trust}</div>
   {testi}
   {note}
  </div>
- {form_html(lp['material'])}
+ {right}
 </div></section>
-<section class="sec" style="background:#fff"><div class="wrap"><span class="eyebrow">Kenapa Plus 'Tra</span><h2>Keunggulan {E(lp['name'])}</h2><div class="cards c3">{ben}</div></div></section>
-<section class="sec"><div class="wrap"><span class="eyebrow">Bukti</span><h2>Dipercaya proyek &amp; buyer</h2><div class="cards c3">{prf}</div></div></section>
+{steps_sec}
+<section class="sec" style="background:#fff"><div class="wrap"><span class="eyebrow">Kenapa Plus 'Tra</span><h2>Keunggulan {E(lp['name'])}</h2>{sys_html}<div class="cards c3" style="margin-top:18px">{ben}</div></div></section>
+<section class="sec"><div class="wrap"><span class="eyebrow">Bukti</span><h2>Dipercaya proyek &amp; buyer</h2><div class="cards c3">{prf}</div>
+<div class="cta" style="margin-top:22px"><a class="btn btn-wa lp-wa" data-niat="Setelah bukti" href="{E(wa)}" target="_blank" rel="noopener">{WAICO}Tanya harga &amp; sampel via WhatsApp</a></div></div></section>
+{form_sec}
 <section class="sec" style="padding-top:0"><div class="wrap narrow"><span class="eyebrow">FAQ</span><h2>Pertanyaan singkat</h2><div class="faq">{faq}</div></div></section>
 <section class="band"><div class="wrap band-in"><div><h2>Siap minta harga atau sampel?</h2><p>Tim kami membalas di jam kerja. Produsen langsung, Piyungan, Bantul, Yogyakarta.</p></div>
 <div class="cta"><a class="btn btn-wa lp-wa" href="{E(wa)}" target="_blank" rel="noopener">{WAICO}Chat WhatsApp</a><a class="btn btn-light" href="#sampel">Minta sampel</a></div></div></section>
@@ -172,7 +228,7 @@ def page(lp):
 <footer><div class="wrap fgrid"><div><h4 style="font-size:1.3rem">Plus 'Tra</h4><p>CV. Putra Mandiri Indonesia. Kws. Industri Banyakan, Jl. Banyakan 1, Sitimulyo, Piyungan, Bantul, Yogyakarta 55792</p></div>
 <div><h4>Info lengkap</h4><p><a href="{lp['canon']}">Halaman produk</a><br><a href="/proyek/">Proyek</a><br><a href="/kontak/">Kontak</a></p></div><div class="copy">© 2026 CV. Putra Mandiri Indonesia · Plus 'Tra®</div></div></footer>
 <div class="lp-bar"><a class="btn btn-wa lp-wa" href="{E(wa)}" target="_blank" rel="noopener">{WAICO}WhatsApp</a><a class="btn btn-red" href="#sampel">Minta sampel</a></div>
-<script src="/assets/lp.js?v=1"></script>
+<script src="/assets/lp.js?v=2"></script>
 </body></html>'''
 
 LPJS = r"""/* Landing page iklan Plus 'Tra: tombol WA + form sampel + pelacakan konversi.
@@ -189,7 +245,8 @@ var ADS_LABEL_FORM = '';
  var tag=' [LP: '+lp+(src?' | '+src:'')+']';
  document.querySelectorAll('a.lp-wa').forEach(function(a){
   var u=new URL(a.href);u.searchParams.set('text',(u.searchParams.get('text')||'')+tag);a.href=u.toString();
-  a.addEventListener('click',function(){if(window.gtag)gtag('event','klik_whatsapp',{halaman:location.pathname,lp:lp});conv(ADS_LABEL_WA);});
+  var niat=a.getAttribute('data-niat')||(a.closest('.lp-bar')?'Bar bawah':(a.closest('.lp-top')?'Header':'Lainnya'));
+  a.addEventListener('click',function(){if(window.gtag)gtag('event','klik_whatsapp',{halaman:location.pathname,lp:lp,niat:niat});conv(ADS_LABEL_WA);});
  });
  var s=document.getElementById('f-send');
  s&&s.addEventListener('click',function(){
