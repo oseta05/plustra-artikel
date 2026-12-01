@@ -194,7 +194,7 @@ def page(lp):
 <link rel="icon" type="image/png" href="/img/favicon-plus.png">
 <link rel="preconnect" href="https://fonts.googleapis.com/"><link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800;9..40,900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/halaman.css?v=9">
+<link rel="stylesheet" href="/assets/halaman.css?v=10">
 {CSS}
 </head>
 <body style="--acc:var(--red)" data-lp="{E(lp['slug'])}" data-produk="{E(lp['name'])}">
