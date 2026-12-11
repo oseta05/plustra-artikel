@@ -15,7 +15,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-01 multi-substrate-coatings-satu-produk-kayu-metal (produk, Plus 'Tra)
 - [x] 2026-12-02 mock-up-sebelum-produksi-hemat-biaya-finishing (produk, Plus 'Tra)
 - [x] 2026-12-11 finishing-kayu-menguning-penyebab-cara-mencegah (edukasi, Finishing kayu)
-- [ ] (edukasi, Cat tembok & bangunan) Cat tembok interior vs eksterior: beda dan cara memilih
+- [x] 2026-12-11 cat-tembok-interior-vs-eksterior-beda-cara-memilih (edukasi, Cat tembok & bangunan)
 - [ ] (edukasi, Bisnis & proyek) Cara menghitung kebutuhan cat untuk proyek gedung
 - [ ] (edukasi, Finishing kayu) Finishing kayu jati untuk furniture outdoor: teak oil atau coating?
 - [ ] (edukasi, Metal & multi substrate) Cara mengecat besi agar tidak cepat berkarat
