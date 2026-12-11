@@ -14,7 +14,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-11-30 cat-intumescent-cara-kerja-melindungi-baja (edukasi, Cat tahan api)
 - [x] 2026-12-01 multi-substrate-coatings-satu-produk-kayu-metal (produk, Plus 'Tra)
 - [x] 2026-12-02 mock-up-sebelum-produksi-hemat-biaya-finishing (produk, Plus 'Tra)
-- [ ] (edukasi, Finishing kayu) Kenapa finishing kayu menguning dan cara mencegahnya
+- [x] 2026-12-11 finishing-kayu-menguning-penyebab-cara-mencegah (edukasi, Finishing kayu)
 - [ ] (edukasi, Cat tembok & bangunan) Cat tembok interior vs eksterior: beda dan cara memilih
 - [ ] (edukasi, Bisnis & proyek) Cara menghitung kebutuhan cat untuk proyek gedung
 - [ ] (edukasi, Finishing kayu) Finishing kayu jati untuk furniture outdoor: teak oil atau coating?
