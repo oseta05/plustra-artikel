@@ -23,7 +23,7 @@ def render(*, path, title, desc, acc, main, schema_extra, crumbs, wa_text, bandh
     schema = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
     out = TPL
     rep = {"{{TITLE}}": E(title), "{{DESC}}": E(desc), "{{URL}}": url, "{{OGTYPE}}": ogtype, "{{ACC}}": acc,
-           "{{SCHEMA}}": schema, "{{MAIN}}": main, "{{WA}}": E(wa("62816650592", wa_text)),
+           "{{SCHEMA}}": schema, "{{MAIN}}": main, "{{WA}}": E(wa("6285186061710", wa_text)),
            "{{WAH}}": E(wa("628122700841", wa_text)), "{{WAICO}}": WAICO, "{{BANDH}}": E(bandh),
            "{{BANDP}}": E(bandp), "{{ONPROD}}": " on" if onprod else "", "{{EXTRACSS}}": extracss}
     for k, v in rep.items():
@@ -61,7 +61,7 @@ def product_page(p):
    <h1>{p['h1']}</h1>
    <p class="lead">{E(p['lead'])}</p>
    <div class="cta">
-    <a class="btn btn-wa" href="{E(wa('62816650592', wa_text))}" target="_blank" rel="noopener">{WAICO}Tanya harga &amp; TDS</a>
+    <a class="btn btn-wa" href="{E(wa('6285186061710', wa_text))}" target="_blank" rel="noopener">{WAICO}Tanya harga &amp; TDS</a>
     <a class="btn btn-ghost" href="/minta-sampel/">Minta sampel / mock-up</a>
    </div>
    <div class="chips">{"".join(f'<span class="chip">{E(c)}</span>' for c in p['chips'])}</div>
@@ -101,7 +101,7 @@ def product_page(p):
     <span class="eyebrow">Data produk</span>
     <h2>Spesifikasi singkat</h2>
     <table class="spec"><tbody>{specs}</tbody></table>
-    <div class="cta" style="margin-top:18px"><a class="btn btn-red" href="{E(wa('62816650592', f"Halo Plus 'Tra, saya ingin minta TDS dan MSDS produk {p['name']}."))}" target="_blank" rel="noopener">Minta TDS &amp; MSDS</a></div>
+    <div class="cta" style="margin-top:18px"><a class="btn btn-red" href="{E(wa('6285186061710', f"Halo Plus 'Tra, saya ingin minta TDS dan MSDS produk {p['name']}."))}" target="_blank" rel="noopener">Minta TDS &amp; MSDS</a></div>
    </div>
   </div>
  </div>

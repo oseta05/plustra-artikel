@@ -23,6 +23,6 @@ var ADS_LABEL_FORM = '';
   var m='Halo Plus \'Tra, saya ingin minta sampel / mock-up.\n\nProduk: '+produk+'\nNama: '+v('f-n')+(v('f-c')?'\nPerusahaan: '+v('f-c'):'')+'\nKota: '+v('f-k')+'\nMaterial: '+v('f-m')+(v('f-v')?'\nKebutuhan: '+v('f-v'):'')+(v('f-a')?'\nAlamat kirim: '+v('f-a'):'')+'\n'+tag;
   if(window.gtag){gtag('event','kirim_form_sampel',{metode:'whatsapp',halaman:location.pathname,lp:lp});gtag('event','generate_lead',{lp:lp});}
   conv(ADS_LABEL_FORM);
-  window.open('https://wa.me/62816650592?text='+encodeURIComponent(m),'_blank','noopener');
+  window.open('https://wa.me/6285186061710?text='+encodeURIComponent(m),'_blank','noopener');
  });
 })();

@@ -147,7 +147,7 @@ def page(lp):
     path = f"/lp/{lp['slug']}/"
     wa_txt = f"Halo Plus 'Tra, saya tertarik dengan {lp['name']} dan ingin info harga & sampel."
     import urllib.parse
-    wa = "https://wa.me/62816650592?text=" + urllib.parse.quote(wa_txt, safe="")
+    wa = "https://wa.me/6285186061710?text=" + urllib.parse.quote(wa_txt, safe="")
     ben = "".join(f'<div class="card" style="--c:var({C5[i%5]})"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for i, (a, b) in enumerate(lp["benefits"]))
     prf = "".join(f'<div class="card" style="--c:var({C5[(i+2)%5]})"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for i, (a, b) in enumerate(lp["proof"]))
     faq = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in lp["faq"])
@@ -159,7 +159,7 @@ def page(lp):
         q, n, r = lp["testi"]
         testi = f'<figure class="lp-testi"><blockquote>“{E(q)}”</blockquote><figcaption><b>{E(n)}</b><br>{E(r)}</figcaption></figure>'
     def wa_link(t):
-        return "https://wa.me/62816650592?text=" + urllib.parse.quote(t, safe="")
+        return "https://wa.me/6285186061710?text=" + urllib.parse.quote(t, safe="")
     intents = lp.get("intents") or [
         ("Tanya harga", f"Halo Plus 'Tra, saya ingin info harga {lp['name']} untuk kebutuhan usaha/proyek saya."),
         ("Minta sampel", f"Halo Plus 'Tra, saya ingin minta sampel {lp['name']}."),
@@ -256,7 +256,7 @@ var ADS_LABEL_FORM = '';
   var m='Halo Plus \'Tra, saya ingin minta sampel / mock-up.\n\nProduk: '+produk+'\nNama: '+v('f-n')+(v('f-c')?'\nPerusahaan: '+v('f-c'):'')+'\nKota: '+v('f-k')+'\nMaterial: '+v('f-m')+(v('f-v')?'\nKebutuhan: '+v('f-v'):'')+(v('f-a')?'\nAlamat kirim: '+v('f-a'):'')+'\n'+tag;
   if(window.gtag){gtag('event','kirim_form_sampel',{metode:'whatsapp',halaman:location.pathname,lp:lp});gtag('event','generate_lead',{lp:lp});}
   conv(ADS_LABEL_FORM);
-  window.open('https://wa.me/62816650592?text='+encodeURIComponent(m),'_blank','noopener');
+  window.open('https://wa.me/6285186061710?text='+encodeURIComponent(m),'_blank','noopener');
  });
 })();
 """
