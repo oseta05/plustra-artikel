@@ -16,7 +16,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-02 mock-up-sebelum-produksi-hemat-biaya-finishing (produk, Plus 'Tra)
 - [x] 2026-12-11 finishing-kayu-menguning-penyebab-cara-mencegah (edukasi, Finishing kayu)
 - [x] 2026-12-11 cat-tembok-interior-vs-eksterior-beda-cara-memilih (edukasi, Cat tembok & bangunan)
-- [ ] (edukasi, Bisnis & proyek) Cara menghitung kebutuhan cat untuk proyek gedung
+- [x] 2026-12-12 cara-menghitung-kebutuhan-cat-proyek-gedung (edukasi, Bisnis & proyek)
 - [ ] (edukasi, Finishing kayu) Finishing kayu jati untuk furniture outdoor: teak oil atau coating?
 - [ ] (edukasi, Metal & multi substrate) Cara mengecat besi agar tidak cepat berkarat
 - [ ] (edukasi, Finishing kayu) Blushing (finishing memutih): penyebab dan solusinya
