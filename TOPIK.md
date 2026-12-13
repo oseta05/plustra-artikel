@@ -18,7 +18,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-11 cat-tembok-interior-vs-eksterior-beda-cara-memilih (edukasi, Cat tembok & bangunan)
 - [x] 2026-12-12 cara-menghitung-kebutuhan-cat-proyek-gedung (edukasi, Bisnis & proyek)
 - [x] 2026-12-12 finishing-kayu-jati-furniture-outdoor-teak-oil-atau-coating (edukasi, Finishing kayu)
-- [ ] (edukasi, Metal & multi substrate) Cara mengecat besi agar tidak cepat berkarat
+- [x] 2026-12-13 cara-mengecat-besi-agar-tidak-cepat-berkarat (edukasi, Metal & multi substrate)
 - [ ] (edukasi, Finishing kayu) Blushing (finishing memutih): penyebab dan solusinya
 - [ ] (produk, Plus 'Tra) Recoating lapangan basket kayu: belajar dari Auriga dan Knight Stadium
 - [ ] (edukasi, Cat tembok & bangunan) Cat mengelupas di dinding: 5 penyebab paling umum
