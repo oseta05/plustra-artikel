@@ -19,7 +19,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-12 cara-menghitung-kebutuhan-cat-proyek-gedung (edukasi, Bisnis & proyek)
 - [x] 2026-12-12 finishing-kayu-jati-furniture-outdoor-teak-oil-atau-coating (edukasi, Finishing kayu)
 - [x] 2026-12-13 cara-mengecat-besi-agar-tidak-cepat-berkarat (edukasi, Metal & multi substrate)
-- [ ] (edukasi, Finishing kayu) Blushing (finishing memutih): penyebab dan solusinya
+- [x] 2026-12-13 blushing-finishing-memutih-penyebab-solusi (edukasi, Finishing kayu)
 - [ ] (produk, Plus 'Tra) Recoating lapangan basket kayu: belajar dari Auriga dan Knight Stadium
 - [ ] (edukasi, Cat tembok & bangunan) Cat mengelupas di dinding: 5 penyebab paling umum
 - [ ] (edukasi, Bisnis & proyek) Apa itu TDS dan MSDS, dan kenapa kontraktor selalu memintanya
