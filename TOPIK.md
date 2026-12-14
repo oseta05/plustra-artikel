@@ -21,7 +21,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-13 cara-mengecat-besi-agar-tidak-cepat-berkarat (edukasi, Metal & multi substrate)
 - [x] 2026-12-13 blushing-finishing-memutih-penyebab-solusi (edukasi, Finishing kayu)
 - [x] 2026-12-14 recoating-lapangan-basket-kayu-auriga-knight-stadium (produk, Plus 'Tra)
-- [ ] (edukasi, Cat tembok & bangunan) Cat mengelupas di dinding: 5 penyebab paling umum
+- [x] 2026-12-14 cat-mengelupas-di-dinding-5-penyebab-umum (edukasi, Cat tembok & bangunan)
 - [ ] (edukasi, Bisnis & proyek) Apa itu TDS dan MSDS, dan kenapa kontraktor selalu memintanya
 - [ ] (edukasi, Finishing kayu) Cara membuat efek antik dan dusty pada furniture
 - [ ] (produk, Plus 'Tra) Finishing untuk furniture hotel bintang 5: standar yang diminta buyer
