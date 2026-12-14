@@ -20,7 +20,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-12 finishing-kayu-jati-furniture-outdoor-teak-oil-atau-coating (edukasi, Finishing kayu)
 - [x] 2026-12-13 cara-mengecat-besi-agar-tidak-cepat-berkarat (edukasi, Metal & multi substrate)
 - [x] 2026-12-13 blushing-finishing-memutih-penyebab-solusi (edukasi, Finishing kayu)
-- [ ] (produk, Plus 'Tra) Recoating lapangan basket kayu: belajar dari Auriga dan Knight Stadium
+- [x] 2026-12-14 recoating-lapangan-basket-kayu-auriga-knight-stadium (produk, Plus 'Tra)
 - [ ] (edukasi, Cat tembok & bangunan) Cat mengelupas di dinding: 5 penyebab paling umum
 - [ ] (edukasi, Bisnis & proyek) Apa itu TDS dan MSDS, dan kenapa kontraktor selalu memintanya
 - [ ] (edukasi, Finishing kayu) Cara membuat efek antik dan dusty pada furniture
