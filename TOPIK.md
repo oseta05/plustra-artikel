@@ -24,7 +24,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-14 cat-mengelupas-di-dinding-5-penyebab-umum (edukasi, Cat tembok & bangunan)
 - [x] 2026-12-15 apa-itu-tds-dan-msds-cat-kenapa-kontraktor-meminta (edukasi, Bisnis & proyek)
 - [x] 2026-12-15 cara-membuat-efek-antik-dan-dusty-pada-furniture (edukasi, Finishing kayu)
-- [ ] (produk, Plus 'Tra) Finishing untuk furniture hotel bintang 5: standar yang diminta buyer
+- [x] 2026-12-16 finishing-furniture-hotel-bintang-5-standar-buyer (produk, Plus 'Tra)
 - [ ] (edukasi, Cat tahan api) Fire rating 1 jam, 2 jam, 2,5 jam: apa artinya untuk struktur baja
 - [ ] (edukasi, Finishing kayu) Kenapa buyer ekspor makin meminta finishing water based
 - [ ] (edukasi, Cat tembok & bangunan) Tembok lembap dan berjamur: penyebab dan langkah perbaikan
