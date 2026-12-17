@@ -26,7 +26,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-15 cara-membuat-efek-antik-dan-dusty-pada-furniture (edukasi, Finishing kayu)
 - [x] 2026-12-16 finishing-furniture-hotel-bintang-5-standar-buyer (produk, Plus 'Tra)
 - [x] 2026-12-16 fire-rating-1-jam-2-jam-struktur-baja (edukasi, Cat tahan api)
-- [ ] (edukasi, Finishing kayu) Kenapa buyer ekspor makin meminta finishing water based
+- [x] 2026-12-17 kenapa-buyer-ekspor-meminta-finishing-water-based (edukasi, Finishing kayu)
 - [ ] (edukasi, Cat tembok & bangunan) Tembok lembap dan berjamur: penyebab dan langkah perbaikan
 - [ ] (edukasi, Metal & multi substrate) Primer untuk metal: kapan wajib dan kapan bisa dilewati
 - [ ] (produk, Plus 'Tra) Custom warna: dari sampel buyer sampai produksi skala pabrik
