@@ -29,7 +29,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-17 kenapa-buyer-ekspor-meminta-finishing-water-based (edukasi, Finishing kayu)
 - [x] 2026-12-17 tembok-lembap-berjamur-penyebab-langkah-perbaikan (edukasi, Cat tembok & bangunan)
 - [x] 2026-12-18 primer-untuk-metal-kapan-wajib-kapan-bisa-dilewati (edukasi, Metal & multi substrate)
-- [ ] (produk, Plus 'Tra) Custom warna: dari sampel buyer sampai produksi skala pabrik
+- [x] 2026-12-18 custom-warna-cat-dari-sampel-buyer-sampai-produksi (produk, Plus 'Tra) Custom warna: dari sampel buyer sampai produksi skala pabrik
 - [ ] (edukasi, Finishing kayu) Kesalahan pengamplasan yang merusak hasil finishing
 - [ ] (edukasi, Bisnis & proyek) Cara memilih supplier cat untuk pabrik furniture
 - [ ] (edukasi, Cat tembok & bangunan) Waktu terbaik mengecat eksterior di iklim tropis
