@@ -31,7 +31,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-18 primer-untuk-metal-kapan-wajib-kapan-bisa-dilewati (edukasi, Metal & multi substrate)
 - [x] 2026-12-18 custom-warna-cat-dari-sampel-buyer-sampai-produksi (produk, Plus 'Tra) Custom warna: dari sampel buyer sampai produksi skala pabrik
 - [x] 2026-12-19 kesalahan-pengamplasan-merusak-hasil-finishing (edukasi, Finishing kayu) Kesalahan pengamplasan yang merusak hasil finishing
-- [ ] (edukasi, Bisnis & proyek) Cara memilih supplier cat untuk pabrik furniture
+- [x] 2026-12-19 cara-memilih-supplier-cat-untuk-pabrik-furniture (edukasi, Bisnis & proyek) Cara memilih supplier cat untuk pabrik furniture
 - [ ] (edukasi, Cat tembok & bangunan) Waktu terbaik mengecat eksterior di iklim tropis
 - [ ] (edukasi, Finishing kayu) Wax untuk furniture: pasta, cair, atau polished?
 - [ ] (produk, Plus 'Tra) Satu supplier untuk seluruh finishing gedung: cat tembok, lantai, dan lapangan
