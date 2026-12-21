@@ -34,7 +34,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-19 cara-memilih-supplier-cat-untuk-pabrik-furniture (edukasi, Bisnis & proyek) Cara memilih supplier cat untuk pabrik furniture
 - [x] 2026-12-20 waktu-terbaik-mengecat-eksterior-iklim-tropis (edukasi, Cat tembok & bangunan) Waktu terbaik mengecat eksterior di iklim tropis
 - [x] 2026-12-20 wax-furniture-pasta-cair-atau-polished (edukasi, Finishing kayu) Wax untuk furniture: pasta, cair, atau polished?
-- [ ] (produk, Plus 'Tra) Satu supplier untuk seluruh finishing gedung: cat tembok, lantai, dan lapangan
+- [x] 2026-12-21 satu-supplier-finishing-gedung-tembok-lantai-lapangan (produk, Plus 'Tra) Satu supplier untuk seluruh finishing gedung: cat tembok, lantai, dan lapangan
 - [ ] (edukasi, Metal & multi substrate) Mengecat rotan dan bambu agar awet
 - [ ] (edukasi, Finishing kayu) Orange peel pada hasil semprot: penyebab dan solusinya
 - [ ] (edukasi, Cat tembok & bangunan) Cat atap dan genteng: fungsi, jenis, dan tips aplikasi
