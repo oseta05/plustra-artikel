@@ -37,7 +37,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-21 satu-supplier-finishing-gedung-tembok-lantai-lapangan (produk, Plus 'Tra) Satu supplier untuk seluruh finishing gedung: cat tembok, lantai, dan lapangan
 - [x] 2026-12-21 mengecat-rotan-dan-bambu-agar-awet (edukasi, Metal & multi substrate) Mengecat rotan dan bambu agar awet
 - [x] 2026-12-22 orange-peel-hasil-semprot-penyebab-solusi (edukasi, Finishing kayu) Orange peel pada hasil semprot: penyebab dan solusinya
-- [ ] (edukasi, Cat tembok & bangunan) Cat atap dan genteng: fungsi, jenis, dan tips aplikasi
+- [x] 2026-12-22 cat-atap-genteng-fungsi-jenis-tips-aplikasi (edukasi, Cat tembok & bangunan) Cat atap dan genteng: fungsi, jenis, dan tips aplikasi
 - [ ] (edukasi, Bisnis & proyek) Menghemat biaya finishing tanpa mengorbankan kualitas
 - [ ] (produk, Plus 'Tra) Polyurethane 1 komponen water based untuk lini produksi furniture
 - [ ] (edukasi, Finishing kayu) Stain kayu: dyes, pigmen, NGR, dan penetrating, apa bedanya
