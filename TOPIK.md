@@ -41,7 +41,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-23 menghemat-biaya-finishing-tanpa-mengorbankan-kualitas (edukasi, Bisnis & proyek) Menghemat biaya finishing tanpa mengorbankan kualitas
 - [x] 2026-12-23 polyurethane-1-komponen-water-based-lini-produksi-furniture (produk, Plus 'Tra) Polyurethane 1 komponen water based untuk lini produksi furniture
 - [x] 2026-12-24 stain-kayu-dye-pigmen-ngr-penetrating-apa-bedanya (edukasi, Finishing kayu)
-- [ ] (edukasi, Cat tahan api) Persiapan permukaan baja sebelum aplikasi cat tahan api
+- [x] 2026-12-24 persiapan-permukaan-baja-sebelum-cat-tahan-api (edukasi, Cat tahan api) Persiapan permukaan baja sebelum aplikasi cat tahan api
 - [ ] (edukasi, Cat tembok & bangunan) Cara merawat lantai parket agar awet bertahun-tahun
 - [ ] (edukasi, Finishing kayu) Kadar air kayu dan pengaruhnya pada hasil finishing
 - [ ] (produk, Plus 'Tra) Ekspor finishing ke Filipina dan Australia: cerita Plus 'Tra
