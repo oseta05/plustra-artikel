@@ -40,7 +40,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-22 cat-atap-genteng-fungsi-jenis-tips-aplikasi (edukasi, Cat tembok & bangunan) Cat atap dan genteng: fungsi, jenis, dan tips aplikasi
 - [x] 2026-12-23 menghemat-biaya-finishing-tanpa-mengorbankan-kualitas (edukasi, Bisnis & proyek) Menghemat biaya finishing tanpa mengorbankan kualitas
 - [x] 2026-12-23 polyurethane-1-komponen-water-based-lini-produksi-furniture (produk, Plus 'Tra) Polyurethane 1 komponen water based untuk lini produksi furniture
-- [ ] (edukasi, Finishing kayu) Stain kayu: dyes, pigmen, NGR, dan penetrating, apa bedanya
+- [x] 2026-12-24 stain-kayu-dye-pigmen-ngr-penetrating-apa-bedanya (edukasi, Finishing kayu)
 - [ ] (edukasi, Cat tahan api) Persiapan permukaan baja sebelum aplikasi cat tahan api
 - [ ] (edukasi, Cat tembok & bangunan) Cara merawat lantai parket agar awet bertahun-tahun
 - [ ] (edukasi, Finishing kayu) Kadar air kayu dan pengaruhnya pada hasil finishing
