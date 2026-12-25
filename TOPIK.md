@@ -43,7 +43,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-24 stain-kayu-dye-pigmen-ngr-penetrating-apa-bedanya (edukasi, Finishing kayu)
 - [x] 2026-12-24 persiapan-permukaan-baja-sebelum-cat-tahan-api (edukasi, Cat tahan api) Persiapan permukaan baja sebelum aplikasi cat tahan api
 - [x] 2026-12-25 cara-merawat-lantai-parket-agar-awet (edukasi, Cat tembok & bangunan) Cara merawat lantai parket agar awet bertahun-tahun
-- [ ] (edukasi, Finishing kayu) Kadar air kayu dan pengaruhnya pada hasil finishing
+- [x] 2026-12-25 kadar-air-kayu-pengaruh-pada-hasil-finishing (edukasi, Finishing kayu) Kadar air kayu dan pengaruhnya pada hasil finishing
 - [ ] (produk, Plus 'Tra) Ekspor finishing ke Filipina dan Australia: cerita Plus 'Tra
 - [ ] (edukasi, Bisnis & proyek) Checklist serah terima pekerjaan cat untuk kontraktor
 - [ ] (edukasi, Metal & multi substrate) Epoxy untuk lantai dan metal: kelebihan dan batasannya
