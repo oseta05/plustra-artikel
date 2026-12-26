@@ -45,6 +45,6 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-25 cara-merawat-lantai-parket-agar-awet (edukasi, Cat tembok & bangunan) Cara merawat lantai parket agar awet bertahun-tahun
 - [x] 2026-12-25 kadar-air-kayu-pengaruh-pada-hasil-finishing (edukasi, Finishing kayu) Kadar air kayu dan pengaruhnya pada hasil finishing
 - [x] 2026-12-26 ekspor-finishing-filipina-australia-plustra (produk, Plus 'Tra) Ekspor finishing ke Filipina dan Australia: cerita Plus 'Tra
-- [ ] (edukasi, Bisnis & proyek) Checklist serah terima pekerjaan cat untuk kontraktor
+- [x] 2026-12-26 checklist-serah-terima-pekerjaan-cat-kontraktor (edukasi, Bisnis & proyek) Checklist serah terima pekerjaan cat untuk kontraktor
 - [ ] (edukasi, Metal & multi substrate) Epoxy untuk lantai dan metal: kelebihan dan batasannya
 - [ ] (edukasi, Finishing kayu) Cara menyimpan cat dan coating agar tidak cepat rusak
