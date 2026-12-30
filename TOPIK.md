@@ -2,7 +2,8 @@
 
 Ambil topik paling atas yang statusnya `[ ]`, tulis artikelnya, lalu ubah jadi `[x] YYYY-MM-DD slug`.
 Komposisi: kira-kira 3 artikel edukasi umum untuk setiap 1 artikel produk/value Plus 'Tra.
-Kalau daftar habis, tambahkan 30 topik baru di bawah dengan pola yang sama, lalu lanjut.
+Jadwal: 2 artikel per minggu (Senin & Kamis), fokus pembeli B2B (pabrik furniture, kontraktor, fabrikator, hotel/developer).
+Kalau daftar habis, jangan menulis artikel; laporkan supaya topik baru disusun bersama Jose.
 
 Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`, `Cat tahan api`, `Metal & multi substrate`, `Bisnis & proyek`, `Plus 'Tra`.
 
@@ -48,3 +49,30 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 - [x] 2026-12-26 checklist-serah-terima-pekerjaan-cat-kontraktor (edukasi, Bisnis & proyek) Checklist serah terima pekerjaan cat untuk kontraktor
 - [x] 2026-12-27 epoxy-lantai-metal-kelebihan-batasan (edukasi, Metal & multi substrate) Epoxy untuk lantai dan metal: kelebihan dan batasannya
 - [x] 2026-12-27 cara-menyimpan-cat-coating-agar-tidak-cepat-rusak (edukasi, Finishing kayu) Cara menyimpan cat dan coating agar tidak cepat rusak
+
+## Antrian B2B (Jan–Mar 2027, 2 artikel per minggu)
+
+- [ ] (edukasi, Cat tahan api) Cat tahan api untuk gudang dan pabrik berstruktur baja: hal yang perlu disiapkan sebelum minta penawaran
+- [ ] (edukasi, Finishing kayu) Uji panel finishing di pabrik furniture: daya rekat, gores, dan ketahanan cairan
+- [ ] (edukasi, Bisnis & proyek) Cara membaca penawaran cat proyek: harga per liter vs biaya per meter persegi
+- [ ] (produk, Plus 'Tra) Cara minta sampel dan mock-up finishing: data yang perlu dikirim ke pabrik cat
+- [ ] (edukasi, Metal & multi substrate) Finishing rangka besi furniture: sistem lapisan untuk bengkel fabrikasi
+- [ ] (edukasi, Cat tahan api) DFT dan WFT pada cat intumescent: cara mengukur ketebalan di lapangan
+- [ ] (edukasi, Finishing kayu) Beralih dari solvent based ke water based di pabrik mebel: tahapan dan penyesuaian alat
+- [ ] (produk, Plus 'Tra) Finishing kayu eksterior resort: pelajaran umum untuk decking dan area kolam
+- [ ] (edukasi, Bisnis & proyek) Menulis spesifikasi cat dalam RKS proyek agar tidak salah beli
+- [ ] (edukasi, Finishing kayu) Menjaga warna finishing konsisten antar batch produksi furniture
+- [ ] (edukasi, Metal & multi substrate) Mengecat baja galvanis dan aluminium: kenapa sering mengelupas
+- [ ] (produk, Plus 'Tra) Cat untuk proyek sekolah: tembok, lantai selasar, dan lapangan dalam satu perencanaan
+- [ ] (edukasi, Cat tahan api) Cat tahan api intumescent vs papan pelindung vs semprot semen untuk baja: cara membandingkan
+- [ ] (edukasi, Finishing kayu) Batas emisi dan bahan kimia finishing untuk furniture ekspor: yang perlu ditanyakan ke buyer
+- [ ] (edukasi, Bisnis & proyek) Checklist inspeksi cat datang di gudang pabrik: batch, segel, dan dokumen
+- [ ] (produk, Plus 'Tra) Custom formula cat untuk pabrik: kapan perlu dan bagaimana prosesnya
+- [ ] (edukasi, Finishing kayu) Menata area semprot pabrik mebel: debu, aliran udara, dan kelembapan
+- [ ] (edukasi, Cat tembok & bangunan) Memilih sistem waterproofing untuk atap dak, kamar mandi, dan kolam pada proyek gedung
+- [ ] (edukasi, Metal & multi substrate) Uji daya rekat cross-cut: cara melakukan dan membaca hasilnya
+- [ ] (produk, Plus 'Tra) Finishing furniture untuk hotel di luar negeri: cara kerja pabrik furniture dan pemasok cat
+- [ ] (edukasi, Bisnis & proyek) Mengatur jadwal pengecatan proyek agar tidak menghambat serah terima
+- [ ] (edukasi, Finishing kayu) Cacat finishing di lini produksi: cara mencatat, melacak penyebab, dan mencegah berulang
+- [ ] (edukasi, Cat tahan api) Dokumen uji cat tahan api: apa yang perlu diperiksa kontraktor dan konsultan
+- [ ] (produk, Plus 'Tra) Dukungan teknis pemasok cat di lapangan: apa yang sebaiknya diminta pembeli proyek

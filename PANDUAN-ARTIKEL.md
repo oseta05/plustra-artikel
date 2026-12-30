@@ -1,9 +1,9 @@
-# Panduan artikel harian Plus 'Tra (untuk Claude)
+# Panduan artikel Plus 'Tra (untuk Claude)
 
 Repo ini adalah sumber halaman `/artikel/` di https://plustracoatings.com.
 Server cPanel menarik repo ini setiap jam (cron `git pull`) lalu menyalin `site/artikel/` dan `site/sitemap-artikel.xml` ke website. Tidak ada login yang diperlukan.
 
-## Tugas setiap hari
+## Tugas setiap jadwal (Senin & Kamis, 1 artikel)
 1. Baca `TOPIK.md`. Ambil topik `[ ]` paling atas.
 2. Riset singkat dengan web search (2–4 sumber tepercaya: produsen cat besar, standar teknis, lembaga resmi) supaya isi akurat dan terkini. Jangan menyalin kalimat sumber; tulis ulang dengan kata sendiri.
 3. Tulis artikel sebagai file `src/YYYY-MM-DD-<slug>.json` (tanggal hari ini, zona Asia/Jakarta). Contoh format: lihat file yang sudah ada di `src/`.
