@@ -52,7 +52,7 @@ Kategori yang dipakai (harus persis): `Finishing kayu`, `Cat tembok & bangunan`,
 
 ## Antrian B2B (Jan–Mar 2027, 2 artikel per minggu)
 
-- [ ] (edukasi, Cat tahan api) Cat tahan api untuk gudang dan pabrik berstruktur baja: hal yang perlu disiapkan sebelum minta penawaran
+- [x] 2026-12-31 cat-tahan-api-gudang-pabrik-baja-persiapan-penawaran (edukasi, Cat tahan api) Cat tahan api untuk gudang dan pabrik berstruktur baja: hal yang perlu disiapkan sebelum minta penawaran
 - [ ] (edukasi, Finishing kayu) Uji panel finishing di pabrik furniture: daya rekat, gores, dan ketahanan cairan
 - [ ] (edukasi, Bisnis & proyek) Cara membaca penawaran cat proyek: harga per liter vs biaya per meter persegi
 - [ ] (produk, Plus 'Tra) Cara minta sampel dan mock-up finishing: data yang perlu dikirim ke pabrik cat
